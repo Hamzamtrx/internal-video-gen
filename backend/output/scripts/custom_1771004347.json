@@ -1,0 +1,86 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 314,
+  "estimated_seconds": 93,
+  "hooks": [
+    "There's something called the pregnenolone steal. It's why you're exhausted no matter what supplement you take."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "There's something called the pregnenolone steal. It's why you're exhausted no matter what supplement you take.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Pregnenolone is the raw material your body uses to make hormones. Think of it like dough. Your body makes one batch of dough, then bakes it into all your different hormones.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 12,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "But when you're stressed, your body needs cortisol to survive. So it takes all the dough for cortisol. Nothing left for energy. Nothing left for anything else. That's the steal.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 12,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "Ashwagandha can't fix this. Maca can't fix this. Nothing synthetic can. Because they don't give your body more dough. They just try to calm down the thief.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 11,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "But you know what does? Beef organs.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "calm"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "A 1972 study out of Germany used radioactive isotope tracing to prove that when you eat an animal organ, those nutrients travel directly to the same organ in your body. You eat ovary, your ovaries get fed. And your ovaries are one of the main places your body makes pregnenolone. Feed the organ, you feed the dough.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 15,
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "That's when I found Shelby. She'd been dealing with the same thing I see in my patients. Exhausted. Brain fog. Weight going up and down like a seesaw. She started eating raw beef organs to fix her own hormones. Her friends thought she'd lost it. So she freeze-dried six of them into capsules for women. Liver, heart, kidney, ovaries, uterus, fallopian tubes. She called it Primal Queen.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 15,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "I started giving it to my patients. Six months later, I didn't recognise them. Not just their energy. Everything. They were booking trips they'd put off for years. Fitting into clothes they'd given up on. One woman ran her first 5K at 47. Another quit the job she'd been too exhausted to leave. When you stop fighting the thief and finally feed the dough, everything changes. Two capsules a day.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 15,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Stop calming the thief. Feed the dough",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": []
+}

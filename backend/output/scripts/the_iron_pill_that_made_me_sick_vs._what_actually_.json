@@ -1,0 +1,94 @@
+{
+  "title": "The Iron Pill That Made Me Sick vs. What Actually Worked",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 162,
+  "estimated_seconds": 75,
+  "hooks": [
+    "I stopped taking iron pills because they made me feel worse than being iron deficient",
+    "My hair stopped falling out when I switched from synthetic vitamins to something our great-grandmothers ate",
+    "I had more energy at 3pm than I'd had in years, and it wasn't from coffee"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I stopped taking iron pills because they made me feel worse than being iron deficient.",
+      "visual_direction": "Close-up of host looking tired, holding iron supplement bottle",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "The constipation, the nausea - my body was rejecting synthetic iron completely.",
+      "visual_direction": "Host shaking head, pushing supplement bottle away",
+      "duration_seconds": 8,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Then I learned beef liver has fifty times more B12 than chicken.",
+      "visual_direction": "Host leaning forward, gesturing with hands for emphasis",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Beef heart has one hundred times more CoQ10 than most foods we eat.",
+      "visual_direction": "Host counting on fingers, looking amazed",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Our ancestors ate nose-to-tail. We just eat muscle meat and wonder why we're exhausted.",
+      "visual_direction": "Host gesturing broadly, making comparison with hands",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Primal Queen puts six grass-fed organs into capsules. No cooking, no weird textures.",
+      "visual_direction": "Host showing supplement bottle, pointing to label",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "After three weeks, I wasn't crashing at 2pm anymore. My hair stopped falling out.",
+      "visual_direction": "Host running fingers through hair, smiling",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "They have a full year guarantee, so there's literally no risk to try it.",
+      "visual_direction": "Host pointing directly at camera, confident expression",
+      "duration_seconds": 8,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "Link's in the description if you're tired of feeling tired all the time.",
+      "visual_direction": "Host pointing down toward description, warm smile",
+      "duration_seconds": 7,
+      "emotion": "casual"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of synthetic iron pills vs. Primal Queen capsules",
+    "Split screen comparison of tired woman vs. energetic woman",
+    "Visual comparison chart showing B12 levels: beef liver vs. chicken",
+    "Time-lapse of woman's energy throughout the day (morning alert, afternoon crash, evening recovery)",
+    "Close-up of hands running through healthy, thick hair",
+    "Product shots of Primal Queen bottle with ingredient callouts"
+  ]
+}

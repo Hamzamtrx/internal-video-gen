@@ -1,0 +1,91 @@
+{
+  "id": "unknown_parsed_1b5266f0",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {},
+  "creators": [],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "Beautiful Latina woman at desk, feet kicked up, doom-scrolling laptop, surrounded by empty coffee cups",
+      "speaker": "Scene",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "1 \u2014 THE SETUP Animated Pixar/3D style. Latina woman, mid 30s, office attire (oversized hoodie or tee), sitting at a messy desk. Feet kicked up on desk. Laptop open on her lap. Empty coffee cups and energy drink cans scattered around. She's doom-scrolling with a bored/tired expression. Room is a home office \u2014 ring light in background, sticky notes on wall, maybe a dead plant. She reads something on screen. Squints. Sits up suddenly, feet drop off desk. Surprised expression. Line: \"65 AI ads... in 7 days?? That's gotta be cap.\"",
+      "speaker": "Scene",
+      "emotion": "surprised",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "2 \u2014 THE ENTRANCE Wall behind her EXPLODES inward. Dust and debris. Coffee cup flies off desk. Through the hole, a superhero lands in classic hero pose \u2014 one knee down, fist on ground, head down. He stands up slowly. Brushes dust off his shoulder like it's nothing. He's big, muscular, wearing a full superhero suit \u2014 primary colors, cape, maybe a logo on the chest that says \"TAA\" or has an AI circuit design. Chiseled jaw, confident smirk. Think Metro Man from Megamind energy \u2014 handsome and way too full of himself. Line: \"Not cap. The name's TryAI Ads \u2014 but you can call me Maximus the Third.\"",
+      "speaker": "Scene",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "3 \u2014 THE WALL Camera on the woman. She's not looking at him. She's staring at the massive hole in her wall. Dust still settling. Completely deadpan. Line: \"You just... you just broke my wall.\"",
+      "speaker": "Scene",
+      "emotion": "serious",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "4 \u2014 THE PIVOT Superhero waves it off dismissively. Doesn't even glance at the wall. Points at her laptop instead. Line: \"And I'll fix it \u2014 AFTER we fix your ad account.\"",
+      "speaker": "Scene",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "5 \u2014 THE OBJECTION Woman crosses her arms. Skeptical face. One eyebrow up. Line: \"Okay but every AI ad I've seen looks like it was made by a microwave. I don't want AI slop.\"",
+      "speaker": "Scene",
+      "emotion": "skeptical",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "6 \u2014 THE PITCH Superhero looks genuinely offended. Hand goes to chest like he's been wounded. Then shifts into full confidence mode \u2014 starts counting on fingers, pacing, cape swishing behind him. Gets increasingly fired up. On \"I didn't put on this cape to make SLOP\" he grabs his cape and holds it out dramatically. Line: \"Slop?? I have a team of 40. We make 4,000 ads a month. We've scaled brands past seven figures. I didn't put on this cape to make SLOP.\"",
+      "speaker": "Scene",
+      "emotion": "skeptical",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "7 \u2014 THE CAPE Woman does a slow up-and-down look at him. Long pause. Unimpressed expression. Deadpan delivery. Line: \"...is the cape necessary?\"",
+      "speaker": "Scene",
+      "emotion": "serious",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "8 \u2014 THE RESPONSE Close-up on superhero's face. Dead serious. No smile. Like she just asked the most disrespectful question imaginable. Line: \"The cape is ALWAYS necessary.\"",
+      "speaker": "Scene",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 10,
+      "dialogue": "9 \u2014 THE CLOSE Woman slowly closes her laptop. Sighs. Half smile creeping in \u2014 she's won over but won't fully admit it. Line: \"...fine. Take my money. But if it's slop I'm billing you for the wall.\"",
+      "speaker": "Scene",
+      "emotion": "serious",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 11,
+      "dialogue": "10 \u2014 THE TAG Superhero crosses arms. Leans back slightly. Confident smirk. Teeth sparkle with an actual animated glint/ding sound effect. Cape billows slightly even though they're indoors. Line: \"Deal.\"",
+      "speaker": "Scene",
+      "emotion": "confident",
+      "visual_direction": ""
+    }
+  ],
+  "hook": "Beautiful Latina woman at desk, feet kicked up, doom-scrolling laptop, surrounded by empty coffee cups",
+  "cta": "10 \u2014 THE TAG Superhero crosses arms. Leans back slightly. Confident smirk. Teeth sparkle with an actual animated glint/ding sound effect. Cape billows slightly even though they're indoors. Line: \"Deal.\"",
+  "raw_text": "UGC Script #4\n\nAvatar 1 - animated latina woman, really good looking stressed ecom brand founder sat at her desk, blonde, cleavage showing\n\nAvatar 2 - male superhero with a cape on with tryaiads logo across his chest\n\nScript:\n\nWoman: \"65 AI ads... in 7 days?? That's gotta be cap.\"\n\nSuperhero: \"Not cap. The name's TryAI Ads \u2014 but you can call me Maximus the Third.\"\n\nWoman: \"You just... you just broke my wall.\"\n\nSuperhero: \"And I'll fix it \u2014 AFTER we fix your ad account.\"\n\nWoman: \"Okay but every AI ad I've seen looks like it was made by a microwave. I don't want AI slop.\"\n\nSuperhero: \"Slop?? I have a team of 40. We make 4,000 ads a month. We've scaled brands past seven figures. I didn't put on this cape to make SLOP.\"\n\nWoman: \"...is the cape necessary?\"\n\nSuperhero: \"The cape is ALWAYS necessary.\"\n\nWoman: \"...fine. Take my money. But if it's slop I'm billing you for the wall.\"\n\nSuperhero: \"Deal.\"\n\nSCENE: Beautiful Latina woman at desk, feet kicked up, doom-scrolling laptop, surrounded by empty coffee cups\n\nSCENE 1 \u2014 THE SETUP\n\nAnimated Pixar/3D style. Latina woman, mid 30s, office attire (oversized hoodie or tee), sitting at a messy desk. Feet kicked up on desk. Laptop open on her lap. Empty coffee cups and energy drink cans scattered around. She's doom-scrolling with a bored/tired expression. Room is a home office \u2014 ring light in background, sticky notes on wall, maybe a dead plant.\n\nShe reads something on screen. Squints. Sits up suddenly, feet drop off desk. Surprised expression.\n\nLine: \"65 AI ads... in 7 days?? That's gotta be cap.\"\n\nSCENE 2 \u2014 THE ENTRANCE\n\nWall behind her EXPLODES inward. Dust and debris. Coffee cup flies off desk. Through the hole, a superhero lands in classic hero pose \u2014 one knee down, fist on ground, head down.\n\nHe stands up slowly. Brushes dust off his shoulder like it's nothing. He's big, muscular, wearing a full superhero suit \u2014 primary colors, cape, maybe a logo on the chest that says \"TAA\" or has an AI circuit design. Chiseled jaw, confident smirk. Think Metro Man from Megamind energy \u2014 handsome and way too full of himself.\n\nLine: \"Not cap. The name's TryAI Ads \u2014 but you can call me Maximus the Third.\"\n\nSCENE 3 \u2014 THE WALL\n\nCamera on the woman. She's not looking at him. She's staring at the massive hole in her wall. Dust still settling. Completely deadpan.\n\nLine: \"You just... you just broke my wall.\"\n\nSCENE 4 \u2014 THE PIVOT\n\nSuperhero waves it off dismissively. Doesn't even glance at the wall. Points at her laptop instead.\n\nLine: \"And I'll fix it \u2014 AFTER we fix your ad account.\"\n\nSCENE 5 \u2014 THE OBJECTION\n\nWoman crosses her arms. Skeptical face. One eyebrow up.\n\nLine: \"Okay but every AI ad I've seen looks like it was made by a microwave. I don't want AI slop.\"\n\nSCENE 6 \u2014 THE PITCH\n\nSuperhero looks genuinely offended. Hand goes to chest like he's been wounded. Then shifts into full confidence mode \u2014 starts counting on fingers, pacing, cape swishing behind him. Gets increasingly fired up. On \"I didn't put on this cape to make SLOP\" he grabs his cape and holds it out dramatically.\n\nLine: \"Slop?? I have a team of 40. We make 4,000 ads a month. We've scaled brands past seven figures. I didn't put on this cape to make SLOP.\"\n\nSCENE 7 \u2014 THE CAPE\n\nWoman does a slow up-and-down look at him. Long pause. Unimpressed expression. Deadpan delivery.\n\nLine: \"...is the cape necessary?\"\n\nSCENE 8 \u2014 THE RESPONSE\n\nClose-up on superhero's face. Dead serious. No smile. Like she just asked the most disrespectful question imaginable.\n\nLine: \"The cape is ALWAYS necessary.\"\n\nSCENE 9 \u2014 THE CLOSE\n\nWoman slowly closes her laptop. Sighs. Half smile creeping in \u2014 she's won over but won't fully admit it.\n\nLine: \"...fine. Take my money. But if it's slop I'm billing you for the wall.\"\n\nSCENE 10 \u2014 THE TAG\n\nSuperhero crosses arms. Leans back slightly. Confident smirk. Teeth sparkle with an actual animated glint/ding sound effect. Cape billows slightly even though they're indoors.\n\nLine: \"Deal.\"",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_Hamza ai test.docx"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "unknown_parsed_cb16dbff",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "gender": "female",
+    "age": "35-45",
+    "hair": "",
+    "clothing": "",
+    "ethnicity": "",
+    "expression": "Competitive, a little intense, clearly knows the science.",
+    "video_style": "animated",
+    "build": "athletic",
+    "raw_description": "AVATAR TYPE: Animated character. Athletic build, coach/scientist hybrid. PERSONALITY: Competitive, a little intense, clearly knows the science. VOICE: Female, 35-45, direct, passionate about performance. REFERENCE: Like your running coach got a PhD in hematology."
+  },
+  "creators": [
+    {
+      "gender": "female",
+      "age": "35-45",
+      "hair": "",
+      "clothing": "",
+      "ethnicity": "",
+      "expression": "Competitive, a little intense, clearly knows the science.",
+      "video_style": "animated",
+      "build": "athletic",
+      "raw_description": "AVATAR TYPE: Animated character. Athletic build, coach/scientist hybrid. PERSONALITY: Competitive, a little intense, clearly knows the science. VOICE: Female, 35-45, direct, passionate about performance. REFERENCE: Like your running coach got a PhD in hematology."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "You're running 50 miles a week. Your coach says push harder. Your body says it can't. One of them is wrong. And it's not your body.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "Female athletes are basically iron-hemorrhaging machines. And nobody's talking about it. Let me show you why.",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "Way number one: menstruation. Obvious. Losing blood, losing iron. Science.",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "Way number two: foot-strike hemolysis. Every time your foot hits the ground, red blood cells RUPTURE. Seriously.",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "Way number three: sweat. You're literally sweating out iron. Through your SKIN.",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "So you're losing iron from bleeding, smashing, AND sweating. Triple threat. Fun.",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "You need 2-3x more iron than a sedentary woman. Is anyone telling you this? No. Cool.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "So what are the options?",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "Iron supplements. 2-10% absorption for ferrous sulfate. The rest just passes straight through. Plus they make you constipated. Which is exactly what you want before a long run. Perfect.",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    },
+    {
+      "scene_number": 10,
+      "dialogue": "What you really want then is, Heme iron. From animal sources. Specifically, liver.",
+      "speaker": "Expert",
+      "emotion": "questioning"
+    },
+    {
+      "scene_number": 11,
+      "dialogue": "35% absorption vs 2-10%. That's not a small difference. That's a completely different league.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 12,
+      "dialogue": "The Maasai. The Tarahumara. Legendary endurance cultures. They didn't take fake iron pills. They ate organ meat. Liver was the first thing given to warriors and runners. Not the muscle. The organs.",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 13,
+      "dialogue": "And female athletes who've switched from synthetic iron to heme iron are seeing ferritin go from single digits to 50-70 range in four months. Mile times dropping. Recovery cutting in half. PRs coming back out of nowhere.",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 14,
+      "dialogue": "And what i love is, it\u2019s never been easier to add these to your diet.",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 15,
+      "dialogue": "There's a woman called Shelby who freeze-dried six organs into capsules. Liver, heart, kidney, ovaries, uterus, fallopian tubes. Called it Primal Queen. The heme iron is just part of it. It also contains B12, copper, CoQ10. Everything an athlete's body burns through at twice the normal rate.",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 16,
+      "dialogue": "Two capsules a day. That's it.",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 17,
+      "dialogue": "And it comes with a 365-day guarantee.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 18,
+      "dialogue": "So in conclusion, you bleed a lot and you need beef organs.",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 19,
+      "dialogue": "Didn\u2019t expect that did you\u2026",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    }
+  ],
+  "hook": "You're running 50 miles a week. Your coach says push harder. Your body says it can't. One of them is wrong. And it's not your body.",
+  "cta": "Didn\u2019t expect that did you\u2026",
+  "raw_text": "MTRX_PQ11_Hs_PBA_SL_AIMUP4\n\nAWARENESS: Problem Aware\n\nAngle - 3am Sleep\n\nFrequently asked questions:\n\nQ: What do I do if I filmed multiple takes of each scene?\n\nA: Please only submit your good takes & merge all the footage of each scene into one file.\n\nQ: When submitting my videos do they need to be edited?\n\nA: No, simply submit your raw footage without adding song, text, filters etc.\n\nQ: Where do I submit my finished videos?\n\nA: Please submit your files in the designated google drive folder above.\n\nQ: Is it necessary to label my video files?\n\nA: Yes, all submitted files that aren't labeled will be returned back to you.\n\nQ: Can I submit my videos after the deadline?\n\nA: If content isn't submitted within the 3 days with no prior communication, only 50% will be paid.\n\nQ: Who can I contact if I have further questions?\n\nA: Feel free to reach out to Katia@mtrxmedia.com for any questions\n\nBRIEF EXPLANATION - MUST WATCH BEFORE PROCEEDING\n\nBRIEF EXPLANATION - MUST WATCH BEFORE PROCEEDING\n\nVideo Explanation\n\nWATCH THIS FIRST TO AVOID REVISIONS\n\nBrief\n\nBrief\n\nClient Name\n\nPrimal Queen\n\nWebsite\n\nhttps://primalqueen.com/\n\nVideo Reference\n\nhttps://www.tiktok.com/@pvwellness/video/7507779628203904278?is_from_webapp=1&web_id=7573708009275115011\n\nHypothesis\n\nFemale athletes deplete iron 3 ways. 'Training harder, getting slower' = instant recognition.\n\nCONCEPT:\nYou're not overtraining. You're iron-depleted.\n\nWHY THIS WILL WORK:\nFE + AI Mashup = 6.7% win rate, $120 CPA. Athletic identity = strong emotional connection.\n\nFORMAT:\nAI Mashup. Sports Scientist Avatar\n\nAvatar / Character\n\nAVATAR TYPE:\nAnimated character. Athletic build, coach/scientist hybrid.\n\nPERSONALITY:\nCompetitive, a little intense, clearly knows the science.\n\nVOICE:\nFemale, 35-45, direct, passionate about performance.\n\nREFERENCE:\nLike your running coach got a PhD in hematology.\n\nCreator Needed\n\n0 (AI + voiceover)\nVoice: Female, 35-45, direct, athletic\n\nItems needed\n\nAnimated avatar\nRunning/lifting footage overlay\n3D blood cells\nIron visualization\nFerritin level graphics\nPerformance data\nProduct shot\n\nAttire\n\nN/A (animated avatar)\n\nSetting\n\nN/A (AI generated visuals + avatar)\n\nFor Creator/Avatar\n\nEditor Note\n\nHook 1\n\nYou're running 50 miles a week. Your coach says push harder. Your body says it can't. One of them is wrong. And it's not your body.\n\nHook 2\n\nFemale athletes lose iron THREE ways. Menstruation is the obvious one. The other two? Your doctor has probably never heard of them.\n\nFor hook #1 - show an ai character running then falling/tripping\n\nFor hook #2 - show an animation like this with blood leaking\n\nhttps://www.tiktok.com/@usgbaby7/video/7574318797855673631?is_from_webapp=1&sender_device=pc\n\nFemale athletes are basically iron-hemorrhaging machines. And nobody's talking about it. Let me show you why.\n\nWay number one: menstruation. Obvious. Losing blood, losing iron. Science.\n\nWay number two: foot-strike hemolysis. Every time your foot hits the ground, red blood cells RUPTURE. Seriously.\n\nWay number three: sweat. You're literally sweating out iron. Through your SKIN.\n\nSo you're losing iron from bleeding, smashing, AND sweating. Triple threat. Fun.\n\nYou need 2-3x more iron than a sedentary woman. Is anyone telling you this? No. Cool.\n\nSo what are the options?\n\nIron supplements. 2-10% absorption for ferrous sulfate. The rest just passes straight through. Plus they make you constipated. Which is exactly what you want before a long run. Perfect.\n\nWhat you really want then is, Heme iron. From animal sources. Specifically, liver.\n\n35% absorption vs 2-10%. That's not a small difference. That's a completely different league.\n\nThe Maasai. The Tarahumara. Legendary endurance cultures. They didn't take fake iron pills. They ate organ meat. Liver was the first thing given to warriors and runners. Not the muscle. The organs.\n\nAnd female athletes who've switched from synthetic iron to heme iron are seeing ferritin go from single digits to 50-70 range in four months. Mile times dropping. Recovery cutting in half. PRs coming back out of nowhere.\n\nAnd what i love is, it\u2019s never been easier to add these to your diet.\n\nThere's a woman called Shelby who freeze-dried six organs into capsules. Liver, heart, kidney, ovaries, uterus, fallopian tubes. Called it Primal Queen. The heme iron is just part of it. It also contains B12, copper, CoQ10. Everything an athlete's body burns through at twice the normal rate.\n\nTwo capsules a day. That's it.\n\nAnd it comes with a 365-day guarantee.\n\nSo in conclusion, you bleed a lot and you need beef organs.\n\nDidn\u2019t expect that did you\u2026\n\nB-roll:\n\nBring every b-roll ai/animation as a green screen video\n\nShow:\n\nAthlete struggling, pace clock declining\n\n3D red blood cells flowing through bloodstream\n\nFoot striking ground, cells bursting on impact\n\nSweat with iron molecules visible\n\nPill bottle with low absorption visual\n\nPerformance data visualization\n\nLiver with 35% absorption graphic\n\nPrimal Queen bottle, athletic context\n\nPR time on stopwatch\n\nMake everything AI animation\n\n#\n\nB-Roll Shot\n\nDefinition / Context\n\n1\n\nAthlete struggling, pace clock declining\n\nVisual hook. Performance decline despite increased training. Classic iron deficiency pattern.\n\n2\n\n3D red blood cells flowing through bloodstream\n\nBlood cells carry iron in hemoglobin. Athletes turn over blood cells faster than sedentary people.\n\n3\n\nFoot striking ground, cells bursting on impact\n\nFoot-strike hemolysis = red blood cells literally rupturing from the impact of running. Real phenomenon. Most doctors don't know about it.\n\n4\n\nSweat with iron molecules visible\n\nIron loss through sweat = 0.3-0.5mg per liter. Athletes can lose 2+ liters per hour. Adds up.\n\n5\n\nPill bottle with low absorption visual\n\nFerrous sulfate = common iron supplement. 2-10% absorption rate. Most passes through unabsorbed.\n\n6\n\nPerformance data visualization\n\nFerritin levels climbing from single digits to optimal. Times improving. Recovery markers.\n\n7\n\nLiver with 35% absorption graphic\n\nHeme iron from animal sources absorbs at 35% vs 2-10% for non-heme. 5-10x more bioavailable.\n\n8\n\nPrimal Queen bottle, athletic context\n\nProduct shot. Position as performance nutrition, not just supplement.\n\n9\n\nPR time on stopwatch\n\nTransformation visual. Concrete outcome: 45 seconds faster mile time.\n\nMedia Upload Instructions (Mandatory)\n\nMedia Upload Instructions (Mandatory)\n\nGoogle Drive\n\nPlease ensure that all video files are uploaded to the designated G Drive folder",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_MTRX_PQ11_Hs_PBA_SL_AIMUP4.docx"
+}

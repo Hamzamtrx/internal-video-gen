@@ -1,0 +1,162 @@
+{
+  "id": "unknown_parsed_80379364",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "gender": "male",
+    "age": "45+",
+    "hair": "",
+    "clothing": "",
+    "ethnicity": "",
+    "expression": "direct",
+    "video_style": "podcast",
+    "build": "",
+    "raw_description": "Direct-to-camera, no-BS VSL. Vivid, darkly funny, and brutally honest. Speaks like he's venting to a friend, not pitching a product. Expressive, sarcastic, and unfiltered."
+  },
+  "creators": [
+    {
+      "gender": "male",
+      "age": "45+",
+      "hair": "",
+      "clothing": "",
+      "ethnicity": "",
+      "expression": "direct",
+      "video_style": "podcast",
+      "build": "",
+      "raw_description": "Direct-to-camera, no-BS VSL. Vivid, darkly funny, and brutally honest. Speaks like he's venting to a friend, not pitching a product. Expressive, sarcastic, and unfiltered."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "GLP-1 users especially men 45+ are enduring a relentless cycle of side effects (acid reflux, constipation, toxic burps, dehydration, and supplement overload) that make every shot day a dreaded event. They\u2019re not looking for hype or miracles, just a way to get the results without feeling like a science experiment or a patient in a clinical trial. By using raw, dark humor and brutally honest language, this script positions Sidekick as the only product that actually makes the GLP-1 journey livable offering real gut support, hydration, energy, and relief from the daily grind, all in one cup.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "No hard sell\u2014Sidekick is shown as a practical, sanity-saving solution, not a miracle",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "Focus on the emotional and physical grind of shot day and the days after",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "Speaks like he\u2019s venting to a friend, not pitching a product",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "Audience is living with GLP-1 side effects, supplement fatigue, and skepticism, and is desperate for something that actually works",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "V2: I take my GLP-1 jab and it's like spinning the wheel of misery.",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "V3: GLP-1. The only thing that made me miss the days when my biggest problem was just being fat and happy.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "GLP-1? Yeah, it\u2019s melting the pounds off me, but it\u2019s also melting my will to live every time I get a shot.",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "I jab myself, and it\u2019s like spinning the wheel of misery.",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    },
+    {
+      "scene_number": 10,
+      "dialogue": "Will today be the day my acid reflux is making me feel like I\u2019m going through a heart attack?",
+      "speaker": "Expert",
+      "emotion": "questioning"
+    },
+    {
+      "scene_number": 11,
+      "dialogue": "Or the day I\u2019m sitting on the toilet, staring at the wall, praying that my brown babies will finally fall out of my ass.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 12,
+      "dialogue": "Or maybe it\u2019s the day my burps are so toxic, my wife doesn\u2019t want anything to do with me\u2026 Again.",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 13,
+      "dialogue": "I\u2019m not quitting. I want the results. But I\u2019m tired of feeling like a science fair project gone wrong, tracking symptoms, popping pills, and wondering if my next meal is going to start World War III in my gut.",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 14,
+      "dialogue": "That\u2019s why I switched to Sidekick.",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 15,
+      "dialogue": "It's got fiber that doesn\u2019t just \u2018keep things moving\u2019. It\u2019s like a bouncer, showing people to the exit, no matter what.",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 16,
+      "dialogue": "It\u2019s got electrolytes to fight that GLP-1 dehydration, instead of drying out like a raisin.",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 17,
+      "dialogue": "It\u2019s got caffeine that actually wakes me up, but doesn\u2019t leave my stomach churning or my hands shaking like I just drank rocket fuel.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 18,
+      "dialogue": "And it\u2019s got low acidity, so I\u2019m not chewing Tums like they\u2019re f*cking Skittles after every cup.",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 19,
+      "dialogue": "Look, I\u2019m not here to sell you a miracle. But if you\u2019re on GLP-1 and you\u2019re tired of feeling like you need a support group, a chemistry degree, and God just to survive the week.",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    },
+    {
+      "scene_number": 20,
+      "dialogue": "Try something that actually lets you live your life, not just survive it.",
+      "speaker": "Expert",
+      "emotion": "questioning"
+    },
+    {
+      "scene_number": 21,
+      "dialogue": "Sidekick is the only thing that\u2019s made this whole GLP-1 sh*t show feel less like a punishment and more like a second chance.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    }
+  ],
+  "hook": "GLP-1 users especially men 45+ are enduring a relentless cycle of side effects (acid reflux, constipation, toxic burps, dehydration, and supplement overload) that make every shot day a dreaded event. They\u2019re not looking for hype or miracles, just a way to get the results without feeling like a science experiment or a patient in a clinical trial. By using raw, dark humor and brutally honest language, this script positions Sidekick as the only product that actually makes the GLP-1 journey livable offering real gut support, hydration, energy, and relief from the daily grind, all in one cup.",
+  "cta": "Sidekick is the only thing that\u2019s made this whole GLP-1 sh*t show feel less like a punishment and more like a second chance.",
+  "raw_text": "VSL Script #1\n\nHypothesis:\n\nAngle Being Tested:\n\nGLP-1 users especially men 45+ are enduring a relentless cycle of side effects (acid reflux, constipation, toxic burps, dehydration, and supplement overload) that make every shot day a dreaded event. They\u2019re not looking for hype or miracles, just a way to get the results without feeling like a science experiment or a patient in a clinical trial. By using raw, dark humor and brutally honest language, this script positions Sidekick as the only product that actually makes the GLP-1 journey livable offering real gut support, hydration, energy, and relief from the daily grind, all in one cup.\n\nDelivery Style:\n\nDirect-to-camera, no-BS VSL\n\nVivid, darkly funny, and brutally honest\n\nNo hard sell\u2014Sidekick is shown as a practical, sanity-saving solution, not a miracle\n\nFocus on the emotional and physical grind of shot day and the days after\n\n/d.\n\nSpeaks like he\u2019s venting to a friend, not pitching a product\n\nExpressive, sarcastic, and unfiltered\n\nAwareness Level:\n\nProblem-aware to solution-aware\n\nAudience is living with GLP-1 side effects, supplement fatigue, and skepticism, and is desperate for something that actually works\n\nReference video\n\nhttps://app.frame.io/player/2311960d-a5ba-4a7c-9f09-67ce47edeb5c\n\nOverlay to have:\n\nHook variants\n\nV2: I take my GLP-1 jab and it's like spinning the wheel of misery.\n\nV3: GLP-1. The only thing that made me miss the days when my biggest problem was just being fat and happy.\n\nGLP-1? Yeah, it\u2019s melting the pounds off me, but it\u2019s also melting my will to live every time I get a shot.\n\nI jab myself, and it\u2019s like spinning the wheel of misery.\n\nWill today be the day my acid reflux is making me feel like I\u2019m going through a heart attack?\n\nOr the day I\u2019m sitting on the toilet, staring at the wall, praying that my brown babies will finally fall out of my ass.\n\nOr maybe it\u2019s the day my burps are so toxic, my wife doesn\u2019t want anything to do with me\u2026 Again.\n\nI\u2019m not quitting. I want the results. But I\u2019m tired of feeling like a science fair project gone wrong, tracking symptoms, popping pills, and wondering if my next meal is going to start World War III in my gut.\n\nThat\u2019s why I switched to Sidekick.\n\nIt's got fiber that doesn\u2019t just \u2018keep things moving\u2019. It\u2019s like a bouncer, showing people to the exit, no matter what.\n\nIt\u2019s got electrolytes to fight that GLP-1 dehydration, instead of drying out like a raisin.\n\nIt\u2019s got caffeine that actually wakes me up, but doesn\u2019t leave my stomach churning or my hands shaking like I just drank rocket fuel. \n\nAnd it\u2019s got low acidity, so I\u2019m not chewing Tums like they\u2019re f*cking Skittles after every cup.\n\nLook, I\u2019m not here to sell you a miracle. But if you\u2019re on GLP-1 and you\u2019re tired of feeling like you need a support group, a chemistry degree, and God just to survive the week.\n\nTry something that actually lets you live your life, not just survive it.\n\nSidekick is the only thing that\u2019s made this whole GLP-1 sh*t show feel less like a punishment and more like a second chance.",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_Sidekick - VSL Script 1.docx"
+}

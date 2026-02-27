@@ -1,0 +1,37 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "couldn\u2019t let this go on any longer, nobody has the time or money for those sort of treatments. So that\u2019s why I formulated Seora Korean brightening cream which has the same active ingredients, at clinical-grade concentrations. 7% Arbutin and 4% Tranexamic Acid.",
+      "speaker": "I",
+      "emotion": "authoritative",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "told my former clients about it, the ones spending thousands in Seoul. They couldn\u2019t believe the same formula was in a $48 cream. And over 100,000 black women and men across the world see visible results in two to three weeks without burning or irritation. If you\u2019ve tried everything then you need to this is different. This is what the professionals actually use. Go to seoraskincare.com. It has a 60-day money back guarantee. If you don\u2019t see visible results you can send it back. Your skin deserves what the celebrities are getting for a fraction of the cost..",
+      "speaker": "I",
+      "emotion": "urgent",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    }
+  ],
+  "creators": [
+    {
+      "id": "creator_1",
+      "gender": "female",
+      "age": "mid 30s",
+      "hair": "",
+      "clothing": ", looking like a founder in her mid 30s",
+      "ethnicity": "black",
+      "expression": "warm and approachable",
+      "raw_description": "Creator Needed\r\n\t\r\nBlack woman, dressed smart, looking like a founder in her mid 30s. Flawless skin. \r\n\r\n\tItems needed If In-House\r\n\tN/a\r\n\r\n\r\n\tAttire for the AI Avatar Or In-house\r\n\tn/a",
+      "video_style": "animated"
+    }
+  ],
+  "title": "MTRX_SE_B1_AIUGC6",
+  "format": "solo_authority"
+}

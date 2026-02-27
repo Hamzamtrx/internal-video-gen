@@ -1,0 +1,52 @@
+# Virtual environments
+venv/
+backend/venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.npm
+
+# Environment files
+.env
+.env.local
+*.env
+
+# Output files (large/generated)
+backend/output/clips/
+backend/output/final/*.mp4
+backend/output/final/*.mp3
+backend/output/avatars/
+backend/output/broll/
+backend/output/animated/
+backend/output/comparison_uploads/
+backend/output/logos/
+*.mp4
+*.mp3
+*.wav
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+server.log
+
+# Temp files
+*.tmp
+*.temp

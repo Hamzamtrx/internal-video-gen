@@ -1,0 +1,94 @@
+{
+  "id": "clean_being_fasting_mimetic",
+  "brand_id": "clean_being",
+  "format_type": "custom",
+  "awareness": "custom",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "I tried the whole 16:8 fasting thing, I skipped breakfast, tried to hold out until lunch. By 10am, I was already starving and honestly, just grumpy.",
+      "speaker": "Expert",
+      "emotion": "frustrated",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "Then I tried one meal a day. That lasted, what, three days? I was so dizzy by the afternoon, I could barely think straight, I was shouting at the kids and my husband couldn't stand me.",
+      "speaker": "Expert",
+      "emotion": "frustrated",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "And you know what's wild? I read that all those \"cellular cleanup\" benefits, autophagy, the stuff that's supposed to help with aging and metabolism... they only really kick in after, like, three days of not eating.",
+      "speaker": "Expert",
+      "emotion": "curious",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "I don't know about you, but I have a job, a family, a life. I can't just disappear for a long weekend and not eat. I barely made it 24 hours before I felt like I was going to faint.",
+      "speaker": "Expert",
+      "emotion": "empathetic",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "And the worst part? I wanted the benefits, better skin, more energy, less puffiness, but the reality is, most of us never get there. We're just torturing ourselves for nothing.",
+      "speaker": "Expert",
+      "emotion": "frustrated",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "So I started digging. Reddit, podcasts, even PubMed. Turns out, there's actually a shortcut.",
+      "speaker": "Expert",
+      "emotion": "curious",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "It's called a \"fasting mimetic.\" which is basically mimicking the benefits of fasting without having to go through the torture. So then I found this supplement, Clean Being. It's literally two capsules, once a day. No starvation, no meal skipping, just a daily habit.",
+      "speaker": "Expert",
+      "emotion": "revealing",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "Here's what's in it. Spermidine to help your body clean out old, junky cells, kind of like taking out the trash inside you.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "Dihydroquercetin helps keep your new, healthy cells safe and helps your body use energy better.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 10,
+      "dialogue": "And Luteolin to help calm down inflammation, so you're not puffy or achy all the time.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 11,
+      "dialogue": "I've been on it for a month now. My skin looks glowier, I have more energy, and I don't feel like I'm fighting my body every day.",
+      "speaker": "Expert",
+      "emotion": "passionate",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 12,
+      "dialogue": "Ask yourself. Would you rather fast or just take two capsules a day? I know which one I'm picking.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": ""
+    }
+  ],
+  "hook": "I tried the whole 16:8 fasting thing, I skipped breakfast, tried to hold out until lunch. By 10am, I was already starving and honestly, just grumpy.",
+  "cta": "Ask yourself. Would you rather fast or just take two capsules a day? I know which one I'm picking."
+}

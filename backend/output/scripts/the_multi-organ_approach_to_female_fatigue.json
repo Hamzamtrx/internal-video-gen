@@ -1,0 +1,94 @@
+{
+  "title": "The Multi-Organ Approach to Female Fatigue",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 168,
+  "estimated_seconds": 72,
+  "hooks": [
+    "Your multivitamin might be why you're still exhausted by 2pm",
+    "What if the fatigue isn't about more coffee, but about ancient nutrition?",
+    "The real reason synthetic vitamins aren't fixing your energy levels"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "Your multivitamin might be why you're still exhausted by 2pm. Here's something I learned recently.",
+      "visual_direction": "Host looking directly at camera, casual setting",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "Synthetic vitamins have absorption rates around 10-20%. Your body doesn't recognize them as real nutrition.",
+      "visual_direction": "Host gesturing, explaining concept",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "But beef liver? It has 50 times more B12 than chicken and 14,000 times more copper.",
+      "visual_direction": "Host emphasizing numbers with hand gestures",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Primal Queen takes six grass-fed organs and freeze-dries them. Like supports like - real organs supporting yours.",
+      "visual_direction": "Host explaining the process, natural hand movements",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Women I know started noticing better energy within 2-3 weeks. Hair got thicker around month two.",
+      "visual_direction": "Host sharing personal anecdotes, leaning in slightly",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Beef heart alone has 100 times more CoQ10 than most foods. That's cellular energy right there.",
+      "visual_direction": "Host making a point, confident posture",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "They offer a full year money-back guarantee. If ancestral nutrition doesn't work, you're covered completely.",
+      "visual_direction": "Host making direct eye contact, reassuring tone",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Check out Primal Queen if you're done with synthetic solutions that aren't actually solving anything.",
+      "visual_direction": "Host wrapping up, casual but direct",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "Link's below. Worth trying if you're tired of being tired all the time.",
+      "visual_direction": "Host pointing down, friendly conclusion",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of Primal Queen supplement bottles on natural wood surface",
+    "Split screen showing synthetic vitamin pills vs. whole organ supplements",
+    "Time-lapse of a woman going through her day with increasing energy",
+    "Grass-fed cattle grazing in open pasture",
+    "Freeze-drying process visualization or equipment",
+    "Before/after shots of women showing improved hair thickness"
+  ]
+}

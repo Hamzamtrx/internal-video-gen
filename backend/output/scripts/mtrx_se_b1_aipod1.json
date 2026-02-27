@@ -1,0 +1,55 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "I've spent over a decade in Seoul's top skin clinics treating hyperpigmentation on every skin tone. And I'll tell you this. American skincare has been selling Black women the same thing for 30 years. One ingredient. One pathway. Praying it works. And when it doesn't they sell you the next one. It\u2019s blasphemous to even call these things skincare.",
+      "speaker": "Expert",
+      "emotion": "authoritative",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "In Korea we figured out decades ago that dark spots aren't a single problem. They're a four-step process. Production, delivery, inflammation and oxidation. If you're not hitting all four you're wasting your money. America gives you one. Korea gives you the system.\r\n7% Arbutin blocks production. 4% Tranexamic Acid cuts delivery. Niacinamide silences the inflammation signal. And glutathione flips dark melanin to light. Four pathways. That's the standard in every top clinic in Seoul, and that's what I give my patients.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "This is SEORA, it has the same formulation I've used on my patients in Seoul for years. All four pathways. Built specifically for melanin-rich skin. And it scored a zero on a skin irritation test.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "Take it and watch what happens. But the best part? It comes with a 60 day money back guarantee because they know they\u2019re not ripping you off.",
+      "speaker": "Expert",
+      "emotion": "skeptical",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    }
+  ],
+  "creators": [
+    {
+      "id": "creator_1",
+      "gender": "male",
+      "age": "mid 30s",
+      "hair": "",
+      "clothing": "",
+      "ethnicity": "korean",
+      "expression": "confident",
+      "raw_description": "cast\r\nNARRATIVE STYLE: Black woman, high energy. Korean dermatologist, factual and confident in the facts.\r\n\tCreator Needed\r\n\tBlack woman similar to reference video\r\nUse a male korean dermatologist \r\n\r\n  \r\n\r\n\tItems needed If In-House\r\n\tN/a\r\n\r\n\r\n\tAttire for the AI Avatar Or In-house\r\n\tn/a",
+      "video_style": "animated"
+    }
+  ],
+  "title": "MTRX_SE_B1_AIPOD1",
+  "format": "solo_authority"
+}

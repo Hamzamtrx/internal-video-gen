@@ -1,0 +1,14 @@
+Collecting notion-client
+  Downloading notion_client-3.0.0-py2.py3-none-any.whl (18 kB)
+Requirement already satisfied: httpx>=0.23.0 in ./venv/lib/python3.9/site-packages (from notion-client) (0.28.1)
+Requirement already satisfied: idna in ./venv/lib/python3.9/site-packages (from httpx>=0.23.0->notion-client) (3.11)
+Requirement already satisfied: httpcore==1.* in ./venv/lib/python3.9/site-packages (from httpx>=0.23.0->notion-client) (1.0.9)
+Requirement already satisfied: anyio in ./venv/lib/python3.9/site-packages (from httpx>=0.23.0->notion-client) (4.12.1)
+Requirement already satisfied: certifi in ./venv/lib/python3.9/site-packages (from httpx>=0.23.0->notion-client) (2026.1.4)
+Requirement already satisfied: h11>=0.16 in ./venv/lib/python3.9/site-packages (from httpcore==1.*->httpx>=0.23.0->notion-client) (0.16.0)
+Requirement already satisfied: typing_extensions>=4.5 in ./venv/lib/python3.9/site-packages (from anyio->httpx>=0.23.0->notion-client) (4.15.0)
+Requirement already satisfied: exceptiongroup>=1.0.2 in ./venv/lib/python3.9/site-packages (from anyio->httpx>=0.23.0->notion-client) (1.3.1)
+Installing collected packages: notion-client
+Successfully installed notion-client-3.0.0
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Users/hss/Projects/mtrx-video/backend/venv/bin/python3 -m pip install --upgrade pip' command.

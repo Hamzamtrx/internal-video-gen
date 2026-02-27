@@ -1,0 +1,95 @@
+{
+  "title": "Why Your Iron Pills Are Making You Worse",
+  "format": "solo",
+  "awareness_level": "solution_aware",
+  "total_words": 142,
+  "estimated_seconds": 52,
+  "hooks": [
+    "I wasted six months on iron pills that made me constipated and still exhausted.",
+    "My functional doctor told me something wild about why synthetic vitamins don't work.",
+    "I threw away $300 worth of supplements after learning this about bioavailability."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I wasted six months on iron pills that made me constipated and still exhausted.",
+      "visual_direction": "Close-up of frustrated woman holding bottle of iron pills",
+      "duration_seconds": 6,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "My functional doctor explained why synthetic vitamins are basically expensive pee.",
+      "visual_direction": "Woman talking directly to camera, animated and explaining",
+      "duration_seconds": 6,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Your body doesn't recognize lab-made nutrients. It needs the real thing.",
+      "visual_direction": "Split screen: synthetic vitamins vs. real food sources",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fifty times more B12 than chicken. Fourteen thousand times more copper.",
+      "visual_direction": "Graphics showing nutrient comparison charts",
+      "duration_seconds": 6,
+      "emotion": "shocked"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "But eating organ meat? Not happening. So I found Primal Queen.",
+      "visual_direction": "Woman making disgusted face, then holding supplement bottle",
+      "duration_seconds": 6,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Six different beef organs in capsules. My body actually recognizes these nutrients.",
+      "visual_direction": "Close-up of capsules, then woman taking them",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "Three weeks in, I wasn't crashing at two PM anymore.",
+      "visual_direction": "Woman working energetically at her desk in afternoon",
+      "duration_seconds": 5,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "And my brain fog? Gone. Like supports like actually works.",
+      "visual_direction": "Woman looking clear-eyed and focused",
+      "duration_seconds": 5,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "Three sixty five day guarantee. Nothing to lose except feeling like garbage.",
+      "visual_direction": "Product shot with guarantee badge, woman looking relieved",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of various synthetic vitamin bottles with dramatic lighting",
+    "Time-lapse of woman going from tired at 2pm to energetic throughout the day",
+    "Split-screen comparison graphics showing nutrient density differences",
+    "Grass-fed cattle grazing in pristine pastures",
+    "Before/after shots of the same woman looking tired vs. vibrant",
+    "Macro shots of the actual Primal Queen capsules",
+    "Woman confidently working, exercising, or spending time with family"
+  ]
+}

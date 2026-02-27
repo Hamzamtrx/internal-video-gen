@@ -1,0 +1,136 @@
+{
+  "id": "primalqueen_mashup",
+  "brand": "Primal Queen",
+  "format": "ai_mashup",
+  "awareness": "problem_aware",
+  "angle": "Perimenopause - Nerve Zaps",
+  "hook": "Random electric shocks under your skin. You Googled it at 2am. You're not crazy. And you're not dying. But something IS happening.",
+  "creators": [
+    {
+      "gender": "female",
+      "age": "mid 40s",
+      "ethnicity": "",
+      "expression": "warm, knowing",
+      "clothing": "professional casual",
+      "hair": "natural waves",
+      "video_style": "direct"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Random electric shocks under your skin. You Googled it at 2am. You're not crazy. And you're not dying. But something IS happening.",
+      "emotion": "empathetic",
+      "visual_direction": "Woman flinching, touching arm, electric shock sensation"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Your nervous system. Beautiful, right? Like fairy lights, except the fairy is going through menopause.",
+      "emotion": "warm",
+      "visual_direction": "3D nervous system lit up like fairy lights"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "See all these nerve endings? They have ESTROGEN RECEPTORS. Nobody tells you this.",
+      "emotion": "revealing",
+      "visual_direction": "Nerve endings with receptors highlighted"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "Estrogen doesn't just affect your ovaries. It controls your ENTIRE nervous system. The whole thing. Brain to fingertips.",
+      "emotion": "authoritative",
+      "visual_direction": "Estrogen binding to receptors throughout body"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "When estrogen drops, your nerves lose their... How do I put this... Emotional regulation.",
+      "emotion": "thoughtful",
+      "visual_direction": "Nerves starting to flicker erratically"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "They start sending pain signals. When there IS no pain. Alarm bells with no fire. Electric shocks. Tingling. Crawling skin. Burning sensations.",
+      "emotion": "serious",
+      "visual_direction": "Nerves sparking randomly, red flashes, various sensations on body map"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "All the same cause. All hormonal.",
+      "emotion": "emphatic",
+      "visual_direction": "Text overlay: ALL HORMONAL"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "Nerve supplements? B vitamins? That weird cream your coworker recommended? None of it works because it's not a NERVE problem.",
+      "emotion": "frustrated",
+      "visual_direction": "Nerve supplement bottles with X marks"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "It's a hormone problem wearing a nerve costume.",
+      "emotion": "revealing",
+      "visual_direction": "Avatar gesturing to costume-like visualization"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Expert",
+      "dialogue": "So what do your nerves actually need? Estrogen. And what does your body need to make estrogen? Raw materials. Simple equation.",
+      "emotion": "confident",
+      "visual_direction": "Simple diagram: raw materials to estrogen to calm nerves"
+    },
+    {
+      "scene_number": 11,
+      "speaker": "Expert",
+      "dialogue": "The body can't manufacture hormones out of nothing. It needs precursors. Specifically from animal organs. Ovary. Uterus. Liver. These contain the building blocks.",
+      "emotion": "authoritative",
+      "visual_direction": "Organs with nutrient pathways"
+    },
+    {
+      "scene_number": 12,
+      "speaker": "Expert",
+      "dialogue": "Women are taking these in capsule form now. Nine organs. Two capsules a day. And the nerves calm down. Because the body finally has what it needs to regulate itself.",
+      "emotion": "hopeful",
+      "visual_direction": "Primal Queen bottle product shot"
+    },
+    {
+      "scene_number": 13,
+      "speaker": "Expert",
+      "dialogue": "It's not magic. It's just biology that nobody explained.",
+      "emotion": "warm",
+      "visual_direction": "Calm nervous system, smooth signals"
+    },
+    {
+      "scene_number": 14,
+      "speaker": "Expert",
+      "dialogue": "Within 6 to 8 weeks, women are saying the zaps stopped. The tingling stopped. The crawling skin. Gone.",
+      "emotion": "confident",
+      "visual_direction": "Transformation - nerves regulated, no random firing"
+    },
+    {
+      "scene_number": 15,
+      "speaker": "Expert",
+      "dialogue": "You're not crazy. You're not dying. You're just depleted. 365-day guarantee.",
+      "emotion": "empathetic",
+      "visual_direction": "Product shot with guarantee badge"
+    }
+  ],
+  "broll_suggestions": [
+    "3D nervous system lit up like fairy lights",
+    "Nerve endings with estrogen receptors highlighted",
+    "Nerves sparking randomly with red flashes",
+    "Body map showing electric shocks, tingling, burning sensations",
+    "Supplement bottles with X marks fading out",
+    "Organs (ovary, uterus, liver) with nutrient pathways",
+    "Primal Queen bottle hero shot",
+    "Calm nervous system with smooth signal flow"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 82,
+  "estimated_seconds": 33,
+  "hooks": [
+    "There's something called the pregnenolone steal. It's why you're exhausted no matter what you take."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "There's something called the pregnenolone steal. It's why you're exhausted no matter what you take.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Pregnenolone is the raw material for all your hormones. Think of it like dough. When you're stressed, your body steals all the dough for cortisol. Nothing left for energy.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 12,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Ashwagandha can't fix this. It calms the thief. It doesn't feed the dough.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 5,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "Beef organs do. That's why I put my patients on Primal Queen. Six organs. Two capsules.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Stop calming the thief. Feed the dough",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": []
+}

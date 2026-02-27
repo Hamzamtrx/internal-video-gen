@@ -1,0 +1,45 @@
+[Script Info]
+Title: Captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,90,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,3,2,10,10,350,1
+Style: Highlight,Arial Black,90,&H0000FFFF,&H0000FFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,3,2,10,10,350,1
+Style: Number,Arial Black,100,&H0000FFFF,&H0000FFFF,&H00000000,&H80000000,1,0,0,0,110,110,0,0,1,6,3,2,10,10,350,1
+Style: Brand,Arial Black,95,&H0080BFFF,&H0080BFFF,&H00000000,&H80000000,1,0,0,0,105,105,0,0,1,5,3,2,10,10,350,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.76,Default,,0,0,0,,{\c&H00FFFF&}THERES{\c&HFFFFFF&} {\c&H00FFFF&}SOMETHING{\c&HFFFFFF&} {\c&H00FFFF&}CALLED{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.76,0:00:02.04,Default,,0,0,0,,{\c&H00FFFF&}THE{\c&HFFFFFF&} {\c&H00FFFF&}PREGNENOLONE{\c&HFFFFFF&} {\c&H00FFFF&}STEAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.24,0:00:02.87,Default,,0,0,0,,{\c&H00FFFF&}ITS{\c&HFFFFFF&} {\c&H00FFFF&}WHY{\c&HFFFFFF&} {\c&H00FFFF&}YOURE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.87,0:00:03.56,Default,,0,0,0,,{\c&H00FFFF&}EXHAUSTED{\c&HFFFFFF&} {\c&H00FFFF&}NO{\c&HFFFFFF&} {\c&H00FFFF&}MATTER{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.56,0:00:04.32,Default,,0,0,0,,{\c&H00FFFF&}WHAT{\c&HFFFFFF&} {\c&H00FFFF&}YOU{\c&HFFFFFF&} {\c&H00FFFF&}TAKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.74,0:00:05.71,Default,,0,0,0,,{\c&H00FFFF&}PREGNENOLONE{\c&HFFFFFF&} {\c&H00FFFF&}IS{\c&HFFFFFF&} {\c&H00FFFF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.71,0:00:06.79,Default,,0,0,0,,{\c&H00FFFF&}RAW{\c&HFFFFFF&} {\c&H00FFFF&}MATERIAL{\c&HFFFFFF&} {\c&H00FFFF&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.79,0:00:07.70,Default,,0,0,0,,{\c&H00FFFF&}ALL{\c&HFFFFFF&} {\c&H00FFFF&}YOUR{\c&HFFFFFF&} {\c&H00FFFF&}HORMONES{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.41,0:00:08.80,Default,,0,0,0,,{\c&H00FFFF&}THINK{\c&HFFFFFF&} {\c&H00FFFF&}OF{\c&HFFFFFF&} {\c&H00FFFF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.80,0:00:09.61,Default,,0,0,0,,{\c&H00FFFF&}LIKE{\c&HFFFFFF&} {\c&H00FFFF&}DOUGH{\c&HFFFFFF&} {\c&H00FFFF&}WHEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.61,0:00:10.46,Default,,0,0,0,,{\c&H00FFFF&}YOURE{\c&HFFFFFF&} {\c&H00FFFF&}STRESSED{\c&HFFFFFF&} {\c&H00FFFF&}YOUR{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.46,0:00:11.80,Default,,0,0,0,,{\c&H00FFFF&}BODY{\c&HFFFFFF&} {\c&H00FFFF&}STEALS{\c&HFFFFFF&} {\c&H00FFFF&}ALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.80,0:00:12.56,Default,,0,0,0,,{\c&H00FFFF&}THE{\c&HFFFFFF&} {\c&H00FFFF&}DOUGH{\c&HFFFFFF&} {\c&H00FFFF&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.56,0:00:14.32,Default,,0,0,0,,{\c&H00FFFF&}CORTISOL{\c&HFFFFFF&} {\fscx115\fscy115\c&H00FFFF&}NOTHING{\fscx100\fscy100\c&HFFFFFF&} {\c&H00FFFF&}LEFT{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.32,0:00:16.19,Default,,0,0,0,,{\c&H00FFFF&}FOR{\c&HFFFFFF&} {\c&H00FFFF&}ENERGY{\c&HFFFFFF&} {\c&H00FFFF&}ASHWAGANDHA{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.19,0:00:17.21,Default,,0,0,0,,{\c&H00FFFF&}CANT{\c&HFFFFFF&} {\c&H00FFFF&}FIX{\c&HFFFFFF&} {\c&H00FFFF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.71,0:00:18.53,Default,,0,0,0,,{\c&H00FFFF&}IT{\c&HFFFFFF&} {\c&H00FFFF&}CALMS{\c&HFFFFFF&} {\c&H00FFFF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.53,0:00:19.89,Default,,0,0,0,,{\c&H00FFFF&}THIEF{\c&HFFFFFF&} {\c&H00FFFF&}IT{\c&HFFFFFF&} {\c&H00FFFF&}DOESNT{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.89,0:00:20.57,Default,,0,0,0,,{\c&H00FFFF&}FEED{\c&HFFFFFF&} {\c&H00FFFF&}THE{\c&HFFFFFF&} {\c&H00FFFF&}DOUGH{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.01,0:00:21.73,Default,,0,0,0,,{\c&H00FFFF&}BEEF{\c&HFFFFFF&} {\c&H00FFFF&}ORGANS{\c&HFFFFFF&} {\c&H00FFFF&}DO{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.85,0:00:22.46,Default,,0,0,0,,{\c&H00FFFF&}THATS{\c&HFFFFFF&} {\c&H00FFFF&}WHY{\c&HFFFFFF&} {\c&H00FFFF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.46,0:00:23.00,Default,,0,0,0,,{\c&H00FFFF&}PUT{\c&HFFFFFF&} {\c&H00FFFF&}MY{\c&HFFFFFF&} {\c&H00FFFF&}PATIENTS{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.00,0:00:23.71,Default,,0,0,0,,{\c&H00FFFF&}ON{\c&HFFFFFF&} {\fscx115\fscy115\c&H00BFFF&}PRIMAL{\fscx100\fscy100\c&HFFFFFF&} {\fscx115\fscy115\c&H00BFFF&}QUEEN{\fscx100\fscy100\c&HFFFFFF&}
+Dialogue: 0,0:00:23.92,0:00:25.00,Default,,0,0,0,,{\c&H00FFFF&}SIX{\c&HFFFFFF&} {\c&H00FFFF&}ORGANS{\c&HFFFFFF&} {\c&H00FFFF&}TWO{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.00,0:00:27.23,Default,,0,0,0,,{\c&H00FFFF&}CAPSULES{\c&HFFFFFF&} {\fscx120\fscy120\c&H00FFFF&}365DAY{\fscx100\fscy100\c&HFFFFFF&} {\c&H00FFFF&}GUARANTEE{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.23,0:00:29.33,Default,,0,0,0,,{\fscx115\fscy115\c&H00FFFF&}STOP{\fscx100\fscy100\c&HFFFFFF&} {\c&H00FFFF&}CALMING{\c&HFFFFFF&} {\c&H00FFFF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.33,0:00:30.35,Default,,0,0,0,,{\c&H00FFFF&}THIEF{\c&HFFFFFF&} {\c&H00FFFF&}FEED{\c&HFFFFFF&} {\c&H00FFFF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.23,0:00:31.71,Default,,0,0,0,,{\c&H00FFFF&}DOUGH{\c&HFFFFFF&} {\c&H00FFFF&}YEAH{\c&HFFFFFF&} {\c&H00FFFF&}DOUGH{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.98,0:00:32.06,Default,,0,0,0,,{\c&H00FFFF&}YEAH{\c&HFFFFFF&}

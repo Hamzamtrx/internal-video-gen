@@ -1,0 +1,103 @@
+{
+  "title": "Hair Horror Reality - Watching Your Femininity Drain Away",
+  "format": "solo_authority",
+  "awareness_level": "most_aware",
+  "lead_angle": "Women are watching their hair disappear because doctors dismiss ferritin levels that are clinically low for hair follicles",
+  "total_words": 186,
+  "estimated_seconds": 72,
+  "hooks": [
+    "I watched clumps of my hair swirl down the shower drain this morning, and for the first time in my life, I could see my scalp through what used to be thick, beautiful hair that made me feel like a woman.",
+    "Your ponytail is half the size it was a year ago. You avoid mirrors. You wear hats to hide what's happening up there.",
+    "That handful of hair in your brush this morning? It's not stress. It's not genetics. Your doctor missed something."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Your ponytail is half the size it was a year ago. You avoid mirrors.",
+      "visual_direction": "Close-up of expert speaking directly to camera, serious expression",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "I've tested over two thousand women's ferritin levels. Your doctor says you're fine.",
+      "visual_direction": "Expert leaning forward, establishing authority",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "The medical range starts at 10. But hair follicles need 70 to hold on.",
+      "visual_direction": "Expert gesturing, explaining the discrepancy",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "You've exhausted every option available to you. Biotin. Collagen. Every shampoo on Amazon.",
+      "visual_direction": "Expert shaking head slightly, frustrated tone",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "Iron pills made you constipated. Your body absorbed almost none of it anyway.",
+      "visual_direction": "Expert explaining with hand gestures",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "I told my patients to eat beef liver. One bite and they're done.",
+      "visual_direction": "Expert making disgusted face, relatable moment",
+      "duration_seconds": 5,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "That's why I started recommending Primal Queen. Freeze-dried organs in a capsule.",
+      "visual_direction": "Expert holding up supplement bottle",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "Six organs. Liver, heart, ovaries. Like supports like - your body recognizes it.",
+      "visual_direction": "Expert explaining mechanism with confident gestures",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "My patients who switch? The shedding slows by week three. Because they're actually absorbing iron.",
+      "visual_direction": "Expert leaning in, sharing results confidently",
+      "duration_seconds": 7,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Get your baseline ferritin tested before you start. Let the bloodwork decide.",
+      "visual_direction": "Expert pointing to camera, direct call-to-action",
+      "duration_seconds": 7,
+      "emotion": "authoritative"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up of hair in shower drain, clumps visible",
+    "Woman looking in mirror touching thinning hair areas",
+    "Supplement bottles on bathroom counter - biotin, collagen",
+    "Blood test results showing ferritin levels",
+    "Primal Queen bottle with capsules spilled out",
+    "Before/after hair thickness comparison"
+  ]
+}

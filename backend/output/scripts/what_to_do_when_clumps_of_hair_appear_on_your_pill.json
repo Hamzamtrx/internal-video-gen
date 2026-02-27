@@ -1,0 +1,111 @@
+{
+  "title": "What to do when clumps of hair appear on your pillow and doctors just shrug",
+  "format": "solo_authority",
+  "awareness_level": "most_aware",
+  "lead_angle": "Your hair is falling out in clumps because biotin and iron pills can't fix what your body can't absorb",
+  "total_words": 180,
+  "estimated_seconds": 72,
+  "hooks": [
+    "What do you do when you're finding clumps of hair on your pillow every morning and the dermatologist just shrugs?",
+    "Your ponytail holder goes around three times now instead of two. The dermatologist says try more biotin.",
+    "Clumps of hair in the shower drain. Your doctor says your iron levels are fine. But are they?"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "What do you do when you're finding clumps of hair on your pillow every morning and the dermatologist just shrugs?",
+      "visual_direction": "Close-up of expert speaking directly to camera with concerned expression",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "I've tested over fifteen hundred women's ferritin levels. Your doctor saying it's fine doesn't make it true.",
+      "visual_direction": "Expert leaning forward, establishing authority through specific patient volume",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "The medical range says 10 is normal. Hair follicles need 70 to hold on to your scalp.",
+      "visual_direction": "Expert gesturing to emphasize the gap between medical standards and reality",
+      "duration_seconds": 6,
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "You've been choking down biotin horse pills for months. Collagen powders. Every shampoo on Amazon.",
+      "visual_direction": "Expert listing failed solutions with slight frustration",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "None of it works because you're not deficient in biotin. You're deficient in iron your body recognizes.",
+      "visual_direction": "Expert making direct eye contact, delivering the mechanism revelation",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "I told my patients to eat beef liver. One bite and they're gagging. Nobody can stomach it.",
+      "visual_direction": "Expert shaking head, showing the practical problem with whole organ meats",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "That's when I found Primal Queen. Freeze-dried organs in capsules. No taste, all the nutrients.",
+      "visual_direction": "Expert introducing product as solution to the taste problem",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "Heme iron from grass-fed liver. The type your body absorbs without a fight.",
+      "visual_direction": "Expert explaining the mechanism with confident delivery",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "My patients who switch? The shedding slows around week three. Because they're finally absorbing it.",
+      "visual_direction": "Expert delivering results with satisfaction and confidence",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Expert",
+      "dialogue": "Like supports like. You eat the organ, it feeds that organ. It's that simple.",
+      "visual_direction": "Expert making the ancestral principle clear and intuitive",
+      "duration_seconds": 6,
+      "emotion": "calm"
+    },
+    {
+      "scene_number": 11,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Get your ferritin tested before you start. Let the bloodwork decide.",
+      "visual_direction": "Expert making direct eye contact for call-to-action with clinical confidence",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of hair clumps on pillow and in shower drain",
+    "Woman looking distressed while examining thinning hair in mirror",
+    "Bottles of biotin supplements and failed hair products scattered on counter",
+    "Split screen comparing synthetic vitamins vs. beef organ capsules",
+    "Before/after shots of hair density improvements",
+    "Lab results showing ferritin levels with expert pointing to numbers"
+  ]
+}

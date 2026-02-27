@@ -1,0 +1,120 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "Two years ago I flew to Seoul because I'd spent over a decade trying to fix my dark spots and nothing in America worked. I wanted the answer. I remember thinking if Korean women have had glass skin for generations maybe the answer isn't in America. Maybe it never was. So I'm in Seoul. Walking into clinics. Asking questions. Being that annoying woman who won't leave until someone explains to me why my skin won't clear. And that's when I met this man ..",
+      "speaker": "Her",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "She walked into my clinic and showed me everything she'd been using. And I told her the same thing I tell every patient. You're not failing. Your products are. Everything she listed targets one pathway. Dark spots on melanin-rich skin involve four. Production. Transport. Inflammation. And oxidation. In Korea we address all four. That's why our skin looks the way it does, even though our complexion is different the science is the same. America was giving her 25% of a solution and charging extortionate prices.",
+      "speaker": "Him",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "And I looked at him and said so why doesn't this exist for Black women? Why has nobody taken what works in Korea and built it for us?",
+      "speaker": "Her",
+      "emotion": "skeptical",
+      "visual_direction": "",
+      "style": "ugc",
+      "scene_type": "hook"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "And that question bothered me. Because she was right. I'd spent over a decade perfecting this system for Korean skin. The science works on melanin. All melanin. But nobody had ever formulated it specifically for women with the most melanin. The women who needed it the most were the ones nobody built it for. And I couldn't unhear that.",
+      "speaker": "Him",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "So I said let's build it then.",
+      "speaker": "Her",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "And she looked at me like she wasn't leaving Seoul until we did. So we built SEORA Skin Brightening Cream.  It contains arbutin, TXA, Niacinamide and Glutathione. The same system Korean clinics have used for decades. But formulated and tested specifically on melanin-rich skin. Not adapted. Not relabeled. Built from scratch for Black women.",
+      "speaker": "Him",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "It scores a zero on a skin irritation test with no burning or bleaching. And it has a 60 day money back guarantee because we're not asking you to trust another brand. We're asking you to test us because we have transformed the skin of over 100,000 black men and women across the world..",
+      "speaker": "Her",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "Korea had the science.",
+      "speaker": "Him",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "We had the reason.",
+      "speaker": "Her",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 10,
+      "dialogue": "Now you have the product. Different caption colour for both speakers Have Seora skincare on the screen in the background, doesnt need to be focused though",
+      "speaker": "Him",
+      "emotion": "urgent",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    }
+  ],
+  "creators": [
+    {
+      "id": "him",
+      "gender": "male",
+      "age": "mid 30s",
+      "hair": "",
+      "clothing": "smart professional attire",
+      "ethnicity": "",
+      "expression": "warm and approachable",
+      "raw_description": "Creator Needed\r\n\t  \r\nr\r\nOne guy looking similar to this, but dressed smart not ins scrubs. Similar clothing to ref video",
+      "video_style": "animated"
+    },
+    {
+      "id": "her",
+      "gender": "female",
+      "age": "early 40s",
+      "hair": "",
+      "clothing": "smart professional attire",
+      "ethnicity": "black",
+      "expression": "warm and approachable",
+      "raw_description": "black woman founder in her early 40s. Dressed smart too.\r\n\r\n\r\n\r\n\r\n\tItems needed If In-House\r\n\tN/a\r\n\r\n\r\n\tAttire for the AI Avatar Or In-house\r\n\tn/a",
+      "video_style": "animated"
+    }
+  ],
+  "title": "MTRX_SE_B1_AISS1",
+  "format": "solo_authority"
+}

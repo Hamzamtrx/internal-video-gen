@@ -1,0 +1,95 @@
+{
+  "title": "Why Your Iron Pills Aren't Working (And What Actually Does)",
+  "format": "solo",
+  "awareness_level": "solution_aware",
+  "total_words": 147,
+  "estimated_seconds": 52,
+  "hooks": [
+    "I wasted two years on iron pills that made me constipated and exhausted.",
+    "Your multivitamin is basically expensive pee. Here's what I switched to.",
+    "I was taking 12 supplements and still felt like garbage every afternoon."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I was taking iron pills that made me constipated and still exhausted by noon.",
+      "visual_direction": "Host looking directly at camera, frustrated expression",
+      "duration_seconds": 6,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "My functional doctor told me synthetic vitamins are basically expensive pee.",
+      "visual_direction": "Host shaking head, slight eye roll",
+      "duration_seconds": 5,
+      "emotion": "skeptical"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Your body doesn't recognize synthetic B12. But beef liver? That it knows.",
+      "visual_direction": "Host pointing to herself, then making recognition gesture",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fifty times more B12 than chicken. Heart has one hundred times more CoQ10.",
+      "visual_direction": "Host counting on fingers, emphasizing numbers",
+      "duration_seconds": 6,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Like supports like. Real organs support your organs. Not synthetic garbage.",
+      "visual_direction": "Host gesturing to body, then dismissive hand wave",
+      "duration_seconds": 5,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "I tried Primal Queen's organ blend. Six organs in one capsule, freeze dried.",
+      "visual_direction": "Host holding up supplement bottle",
+      "duration_seconds": 5,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "Week three, my brain actually worked in the morning. No more two PM crash.",
+      "visual_direction": "Host tapping temple, then energetic gesture",
+      "duration_seconds": 6,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Three sixty five day guarantee. Literally nothing to lose except feeling like garbage.",
+      "visual_direction": "Host shrugging, matter-of-fact expression",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "Check out Primal Queen. Your ancestors knew what they were doing.",
+      "visual_direction": "Host nodding knowingly at camera",
+      "duration_seconds": 4,
+      "emotion": "empathetic"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up of synthetic vitamin pills scattered on counter",
+    "Split screen: synthetic vitamins vs organ meat capsules",
+    "Time-lapse of woman going from tired to energetic throughout day",
+    "Historical footage of ancestral eating practices",
+    "Before/after shots of tired vs energetic woman",
+    "Close-up of Primal Queen supplement bottle and capsules",
+    "Graph showing nutrient absorption rates: synthetic vs organ meats"
+  ]
+}

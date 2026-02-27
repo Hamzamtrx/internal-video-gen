@@ -1,0 +1,118 @@
+{
+  "title": "Why synthetic supplements fail while your grandmother's nutrition wisdom works",
+  "format": "solo_authority",
+  "awareness_level": "most_aware",
+  "lead_angle": "Synthetic supplements can't replicate what our ancestors ate - real organs that your body actually recognizes and absorbs",
+  "total_words": 198,
+  "estimated_seconds": 66,
+  "hooks": [
+    "Your multivitamin has 14,000 times less copper than beef liver",
+    "Synthetic B12 versus real beef liver - your body knows the difference",
+    "Like supports like - eat the organ, feed that organ"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Your multivitamin has 14,000 times less copper than beef liver.",
+      "visual_direction": "Close-up of expert, serious expression, direct eye contact with camera",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "That's not a typo. Fourteen thousand times less.",
+      "visual_direction": "Slight lean forward, emphasizing the number",
+      "duration_seconds": 5,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Your body recognizes real nutrients. It doesn't recognize synthetic copies.",
+      "visual_direction": "Hand gesture showing contrast between two things",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "Like supports like. Eat the organ, feed that organ.",
+      "visual_direction": "Simple pointing gesture to emphasize the connection",
+      "duration_seconds": 5,
+      "emotion": "calm"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "Our ancestors ate nose to tail. We eat muscle meat and wonder why we're exhausted.",
+      "visual_direction": "Slight shake of head, showing the disconnect",
+      "duration_seconds": 7,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "Beef heart has 100 times more CoQ10 than most foods.",
+      "visual_direction": "Direct eye contact, stating fact confidently",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "Beef liver delivers 50 times more B12 than chicken.",
+      "visual_direction": "Continuing the factual delivery, building the case",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "Nobody's eating raw organs. That's why we freeze-dry them.",
+      "visual_direction": "Acknowledging the practical reality with slight smile",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "Six organs in one capsule. Your body gets what it actually needs.",
+      "visual_direction": "Clear, confident delivery of the solution",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Expert",
+      "dialogue": "Energy comes back because you're finally feeding your organs, not fooling them.",
+      "visual_direction": "Slight lean back, satisfied with the explanation",
+      "duration_seconds": 7,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 11,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Get your baseline bloodwork done first.",
+      "visual_direction": "Direct, clinical delivery of the offer",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 12,
+      "speaker": "Expert",
+      "dialogue": "Let the results decide if ancestral nutrition beats synthetic supplements.",
+      "visual_direction": "Final confident statement, slight nod",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up comparison shots of colorful synthetic vitamins versus natural beef liver",
+    "Historical imagery of traditional butcher shops or ancestral eating",
+    "Scientific lab imagery showing nutrient density comparisons",
+    "Before/after bloodwork results on screen",
+    "Close-up of Primal Queen capsules"
+  ]
+}

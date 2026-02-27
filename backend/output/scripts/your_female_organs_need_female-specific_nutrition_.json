@@ -1,0 +1,102 @@
+{
+  "title": "Your Female Organs Need Female-Specific Nutrition - Not Generic Men's Vitamins",
+  "format": "solo_authority",
+  "awareness_level": "most_aware",
+  "lead_angle": "The supplement industry ignores women's unique nutritional needs while selling us the same generic solutions as men, but female organs need female-specific organ nutrition.",
+  "total_words": 185,
+  "estimated_seconds": 68,
+  "hooks": [
+    "Your period shows up whenever it feels like it, your mood swings like a pendulum, and every supplement aisle treats you like a smaller version of a man.",
+    "Your ovaries are screaming for nutrients... but you're feeding them synthetic vitamins made for men's bodies.",
+    "Your hormones are completely garbage at everything because the supplement industry pretends women don't exist."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Your period shows up whenever it feels like it... your mood swings like a pendulum, and every supplement treats you like a smaller man.",
+      "visual_direction": "Expert speaking directly to camera in podcast setting, serious expression",
+      "duration_seconds": 6,
+      "emotion": "angry"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Look, I've treated over fifteen hundred women with hormone chaos. You know what's missing?",
+      "visual_direction": "Expert leaning forward, building authority through patient volume",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Female-specific nutrition! Your ovaries... your uterus... they need nutrients from female organs, not synthetic garbage!",
+      "visual_direction": "Expert gesturing with emphasis, passionate delivery",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "You've exhausted every option available to you. Multivitamins, biotin, iron pills that destroy your gut.",
+      "visual_direction": "Expert listing with fingers, frustrated tone",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "None of it works because your female hormones don't recognize synthetic vitamins made in a lab!",
+      "visual_direction": "Expert shaking head, explaining the disconnect",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "I told my patients to eat raw ovaries... raw uterus. Nobody could stomach it!",
+      "visual_direction": "Expert with disgusted expression, relating to patient experience",
+      "duration_seconds": 5,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "That's why I found Primal Queen. Six female organs... freeze-dried into capsules.",
+      "visual_direction": "Expert holding product or gesturing to solution",
+      "duration_seconds": 5,
+      "emotion": "calm"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "Like supports like. You eat the organ... it feeds that organ. Your body recognizes real nutrients!",
+      "visual_direction": "Expert explaining mechanism with hand gestures",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "My patients who switch? Cycles regulate by month two... because their ovaries are finally getting what they need!",
+      "visual_direction": "Expert smiling, delivering positive results",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Track your cycle before you start... let your hormones decide.",
+      "visual_direction": "Expert confident, direct eye contact with camera",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of generic multivitamin bottles in supplement aisle",
+    "Split screen comparison of synthetic pills vs. freeze-dried organ capsules",
+    "Calendar showing irregular period tracking",
+    "Woman looking frustrated in mirror",
+    "Grass-fed cattle grazing in pasture"
+  ]
+}

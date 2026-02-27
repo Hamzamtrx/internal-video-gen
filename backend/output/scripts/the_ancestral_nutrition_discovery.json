@@ -1,0 +1,101 @@
+{
+  "title": "The Ancestral Nutrition Discovery",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 178,
+  "estimated_seconds": 82,
+  "hooks": [
+    "I used to crash every single afternoon at 2pm, no matter how much coffee I drank",
+    "My hair was falling out in clumps and my doctor said my bloodwork was 'normal'",
+    "I spent hundreds on multivitamins that made me feel exactly the same - tired and foggy"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I used to crash every single afternoon at 2pm, no matter how much coffee I drank.",
+      "visual_direction": "Host looking tired, checking clock showing 2pm",
+      "duration_seconds": 8,
+      "emotion": "tired"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "My hair was thinning, my periods were all over the place, and I felt like garbage.",
+      "visual_direction": "Host touching hair, looking frustrated",
+      "duration_seconds": 8,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Then I learned something wild - beef liver has fifty times more B12 than chicken.",
+      "visual_direction": "Host looking surprised, leaning forward",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "And beef heart? One hundred times more CoQ10 than most foods we eat today.",
+      "visual_direction": "Host gesturing with hands to emphasize numbers",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Our great-grandmothers ate these organs regularly. We just... stopped. And started feeling terrible.",
+      "visual_direction": "Host shaking head, looking thoughtful",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "So I tried Primal Queen's beef organ capsules - liver, heart, kidney, even ovaries.",
+      "visual_direction": "Host holding supplement bottle, reading label",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "Within three weeks, no afternoon crashes. My hair stopped falling out completely.",
+      "visual_direction": "Host running fingers through hair confidently",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fourteen thousand times more copper than chicken breast, by the way.",
+      "visual_direction": "Host emphasizing with finger gestures",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "Your body recognizes real nutrients. Synthetic vitamins? Not so much. This actually works.",
+      "visual_direction": "Host comparing pill bottle to synthetic vitamins",
+      "duration_seconds": 8,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Solo",
+      "dialogue": "They offer a full year money-back guarantee. Link's in the show notes.",
+      "visual_direction": "Host pointing down toward description",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of energy levels throughout the day - morning alertness vs afternoon crash",
+    "Split screen comparison of synthetic vitamin pills vs natural organ meat capsules",
+    "Time-lapse of hair health improvement over weeks",
+    "Historical footage or images of traditional food preparation including organ meats",
+    "Scientific charts showing nutrient density comparisons between foods"
+  ]
+}

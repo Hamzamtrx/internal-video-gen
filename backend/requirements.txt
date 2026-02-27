@@ -1,0 +1,32 @@
+# MTRX Video API Dependencies
+
+# Web framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# API clients
+anthropic>=0.18.0
+google-genai>=0.3.0
+elevenlabs>=1.0.0
+
+# Audio/Video processing
+ffmpeg-python>=0.2.0
+pydub>=0.25.1
+openai-whisper>=20231117
+
+# Document parsing
+python-docx>=0.8.11
+pdfplumber>=0.10.0
+
+# Async HTTP for parallel Kling jobs
+aiohttp>=3.9.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+rich>=13.7.0
+typer>=0.9.0
+
+# Notion Integration
+notion-client>=2.0.0

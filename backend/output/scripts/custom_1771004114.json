@@ -1,0 +1,62 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 56,
+  "estimated_seconds": 23,
+  "hooks": [
+    "There's something called the pregnenolone steal."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "There's something called the pregnenolone steal.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "It's why you're exhausted no matter what supplement you take.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Pregnenolone is the raw material your body uses to make hormones.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "She'd been dealing with the same thing I see in my patients.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 5,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "Exhausted. Brain fog. Weight going up and down.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "calm"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "She started eating raw beef liver and everything changed.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": []
+}

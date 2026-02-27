@@ -1,0 +1,24 @@
+{
+  "id": "primal_queen_custom_test_line_1_test",
+  "brand_id": "primal_queen",
+  "format_type": "custom",
+  "awareness": "custom",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "Test line 1",
+      "speaker": "Expert",
+      "emotion": "authoritative",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "Test line 2",
+      "speaker": "Expert",
+      "emotion": "passionate",
+      "visual_direction": ""
+    }
+  ],
+  "hook": "Test line 1",
+  "cta": "Test line 2"
+}

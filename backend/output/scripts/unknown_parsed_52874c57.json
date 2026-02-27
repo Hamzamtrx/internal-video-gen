@@ -1,0 +1,210 @@
+{
+  "id": "unknown_parsed_52874c57",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "gender": "female",
+    "age": "mid 30s",
+    "hair": "",
+    "clothing": "",
+    "ethnicity": "black",
+    "expression": "argumentative, loud, passionate, defensive",
+    "video_style": "animated",
+    "build": "",
+    "raw_description": "Two black women Jada and Lakeisha. Lakiesha - the one using ambi, has dark spots on her face. Jada - the one who uses Seora, no dark spots. Both aged mid 30's. NARRATIVE STYLE: Argumentative. Jada loud and passionate, Lakeisha trying to defend herself but ultimately gives in as it goes on."
+  },
+  "creators": [
+    {
+      "gender": "female",
+      "age": "mid 30s",
+      "hair": "",
+      "clothing": "",
+      "ethnicity": "black",
+      "expression": "argumentative, loud, passionate, defensive",
+      "video_style": "animated",
+      "build": "",
+      "raw_description": "Two black women Jada and Lakeisha. Lakiesha - the one using ambi, has dark spots on her face. Jada - the one who uses Seora, no dark spots. Both aged mid 30's. NARRATIVE STYLE: Argumentative. Jada loud and passionate, Lakeisha trying to defend herself but ultimately gives in as it goes on."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "inarguable evidence and that credibility converts.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "NARRATIVE STYLE: Argumentative. Jada loud and passionate, Lakeisha trying to defend herself but ultimately gives in as it goes on.",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "Two black women Jada and Lakeisha",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "Lakiesha - the one using ambi, has dark spots on her face",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "Jada - the one who uses Seora, no dark spots",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "Crowd is black women of different ages 30-55",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "JADA: When was the last Ambi made a difference for your dark spots, cos right now I can play connect the dots on your face.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "[crowd make a noise like oooooo\u201d]",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "LAKEISHA: ...I mean it takes time-.",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    },
+    {
+      "scene_number": 10,
+      "dialogue": "JADA: [interrupts getting loud] WHEN WAS THE LAST TIME LAKEISHA?",
+      "speaker": "Expert",
+      "emotion": "questioning"
+    },
+    {
+      "scene_number": 11,
+      "dialogue": "LAKEISHA: Like\u2026 pre covid.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 12,
+      "dialogue": "Then start from hook 1",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 13,
+      "dialogue": "Start from - Pull up the Ambi website",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 14,
+      "dialogue": "this caption style. Use diff colour for each avatar",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 15,
+      "dialogue": "JADA:  [Gets reviews up on phone] Pull up the Ambi website right now and look at their reviews.  2.8 stars. Look what people are saying. \"The new formula is terrible.\" \"Product doesn\u2019t work.\" \"Bring back the old Ambi\" That's not me talking. That's thousands of black women around the world.",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 16,
+      "dialogue": "LAKEISHA: Maybe their skin just responds differently?.",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 17,
+      "dialogue": "JADA: It's not their skin that's different. It's the formula. The old Ambi had hydroquinone. That's what actually worked. The FDA pulled hydroquinone from over the counter and Ambi quietly swapped to 2% arbutin and told nobody. The five star reviews are from 2019. The one star reviews are from last month. You're not using the same product our mama\u2019s used.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 18,
+      "dialogue": "LAKEISHA: So what you're saying is I've been wasting my money?",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 19,
+      "dialogue": "JADA: I'm saying the product you're loyal to isn't loyal to you.",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    },
+    {
+      "scene_number": 20,
+      "dialogue": "LAKEISHA: So what then? What's the miracle cream this time?",
+      "speaker": "Expert",
+      "emotion": "questioning"
+    },
+    {
+      "scene_number": 21,
+      "dialogue": "JADA: SEORA Korean Brightening Cream, it gives you 7% arbutin, which is three and a half times the dose of Ambi, plus TXA which stops pigment reaching the surface, niacinamide which shuts down the inflammatory response that triggers overproduction, and glutathione which addresses the melanin that's already deposited. That's four mechanisms versus one. At clinical concentrations versus whatever Ambi is doing. It's not a miracle. Ambi is washed girl, you need to wake up.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 22,
+      "dialogue": "LAKEISHA: And how much is this Seora thing gonna cost me?",
+      "speaker": "Expert",
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 23,
+      "dialogue": "JADA: $48. It\u2019s buy one get one free right now with a 60 day money back guarantee. And it actually works.",
+      "speaker": "Expert",
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 24,
+      "dialogue": "[show a crowd reaction here of someone raising their eyebrows and nodding their head]",
+      "speaker": "Expert",
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 25,
+      "dialogue": "LAKEISHA: [pause] ...I'm not saying you're right.",
+      "speaker": "Expert",
+      "emotion": "urgent"
+    },
+    {
+      "scene_number": 26,
+      "dialogue": "JADA: You don't have to say it. Your dark spots will say it for you in three weeks.",
+      "speaker": "Expert",
+      "emotion": "revealing"
+    },
+    {
+      "scene_number": 27,
+      "dialogue": "Add heated debate, war music",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 28,
+      "dialogue": "Use some 50/50 split screens of both avatars",
+      "speaker": "Expert",
+      "emotion": "intense"
+    },
+    {
+      "scene_number": 29,
+      "dialogue": "Cinical studies on ingredients for Seora",
+      "speaker": "Expert",
+      "emotion": "sarcastic"
+    }
+  ],
+  "hook": "inarguable evidence and that credibility converts.",
+  "cta": "Cinical studies on ingredients for Seora",
+  "raw_text": "(Enter naming convention)\n\nBRIEF EXPLANATION - MUST WATCH BEFORE PROCEEDING\n\nBRIEF EXPLANATION - MUST WATCH BEFORE PROCEEDING\n\nVideo Explanation\n\nWATCH THIS FIRST TO AVOID REVISIONS\n\nBrief\n\nBrief\n\nClient Name\n\nSeora\n\nWebsite\n\nhttps://seoraskincare.com/\n\nVideo Reference\n\nhttps://app.frame.io/player/4c6f1d02-df5d-4626-b95f-da00e54798eb\n\nHypothesis\n\nCONCEPT: Two black women debate Seora vs Ambi\n\nWHY THIS WILL WORK: using rating data destroys Ambi loyalty through\n\ninarguable evidence and that credibility converts.\nFORMAT: Debate\n\nNARRATIVE STYLE: Argumentative. Jada loud and passionate, Lakeisha trying to defend herself but ultimately gives in as it goes on.\n\nCreator Needed\n\nTwo black women Jada and Lakeisha\n\nLakiesha - the one using ambi, has dark spots on her face\n\nJada - the one who uses Seora, no dark spots\n\nBoth aged mid 30\u2019s.\n\nCrowd is black women of different ages 30-55\n\nItems needed If In-House\n\nN/a\n\nAttire for the AI Avatar Or In-house\n\nn/a\n\nFor Creator/Avatar\n\nEditor Note\n\nHook variants \n\nHook 1  When was the last Ambi made a difference for your dark spots, cos right now I can play connect the dots on your face.\n\nJADA: When was the last Ambi made a difference for your dark spots, cos right now I can play connect the dots on your face.\n\n[crowd make a noise like oooooo\u201d]\n\nLAKEISHA: ...I mean it takes time-.\n\nJADA: [interrupts getting loud] WHEN WAS THE LAST TIME LAKEISHA?\n\nLAKEISHA: Like\u2026 pre covid.\n\nHook 2 news report style: Breaking news, two women start a huge brawl at an event in San Diego over who uses the better cream to treat melasma. [Show both black women having a fight at the debate, pulling hair etc, swearing at each other and security breaking them up] Take a look at this.\n\nThen start from hook 1\n\nHook 3\n\nStart from - Pull up the Ambi website\n\nthis caption style. Use diff colour for each avatar\n\nJADA:  [Gets reviews up on phone] Pull up the Ambi website right now and look at their reviews.  2.8 stars. Look what people are saying. \"The new formula is terrible.\" \"Product doesn\u2019t work.\" \"Bring back the old Ambi\" That's not me talking. That's thousands of black women around the world.\n\nLAKEISHA: Maybe their skin just responds differently?.\n\nJADA: It's not their skin that's different. It's the formula. The old Ambi had hydroquinone. That's what actually worked. The FDA pulled hydroquinone from over the counter and Ambi quietly swapped to 2% arbutin and told nobody. The five star reviews are from 2019. The one star reviews are from last month. You're not using the same product our mama\u2019s used.\n\nLAKEISHA: So what you're saying is I've been wasting my money?\n\nJADA: I'm saying the product you're loyal to isn't loyal to you.\n\nLAKEISHA: So what then? What's the miracle cream this time?\n\nJADA: SEORA Korean Brightening Cream, it gives you 7% arbutin, which is three and a half times the dose of Ambi, plus TXA which stops pigment reaching the surface, niacinamide which shuts down the inflammatory response that triggers overproduction, and glutathione which addresses the melanin that's already deposited. That's four mechanisms versus one. At clinical concentrations versus whatever Ambi is doing. It's not a miracle. Ambi is washed girl, you need to wake up.\n\nLAKEISHA: And how much is this Seora thing gonna cost me?\n\nJADA: $48. It\u2019s buy one get one free right now with a 60 day money back guarantee. And it actually works.\n\n[show a crowd reaction here of someone raising their eyebrows and nodding their head]\n\nLAKEISHA: [pause] ...I'm not saying you're right.\n\nJADA: You don't have to say it. Your dark spots will say it for you in three weeks.\n\nAdd heated debate, war music\n\nUse some 50/50 split screens of both avatars\n\nB roll images to use\n\nAmbi product\n\nAmbi reviews\n\nSeora product\n\nCinical studies on ingredients for Seora\n\n5 star Seora reviews",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_Seora Debate Script 1 .docx"
+}

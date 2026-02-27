@@ -1,0 +1,69 @@
+{
+  "title": "Six Organs Formula - Primal Queen Direct Offer",
+  "format": "solo_authority",
+  "awareness_level": "most_aware",
+  "lead_angle": "Primal Queen's six-organ formula with female-specific organs delivers bioavailable nutrients your body actually recognizes, unlike synthetic multivitamins",
+  "total_words": 95,
+  "estimated_seconds": 35,
+  "hooks": [
+    "This grass-fed beef organ capsule has six organs including ovaries, uterus, and fallopian tubes. Primal Queen.",
+    "Six organs in two capsules. Liver, heart, kidney, ovaries, uterus, fallopian tubes. This is Primal Queen.",
+    "Primal Queen. Six female-specific organs freeze-dried into capsules. Your body knows the difference."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "This grass-fed beef organ capsule has six organs... including ovaries, uterus, and fallopian tubes.",
+      "visual_direction": "Close-up of Primal Queen bottle, expert holding it confidently",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Fifty-four ninety-nine. Three hundred sixty-five day guarantee. Two capsules daily.",
+      "visual_direction": "Expert gesturing, price text overlay, guarantee badge visible",
+      "duration_seconds": 5,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Your body recognizes real organs. It doesn't recognize synthetic multivitamins.",
+      "visual_direction": "Split screen showing synthetic pills vs. Primal Queen capsules",
+      "duration_seconds": 4,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "My patients who switch? Hair thickens, energy returns... because their body finally gets what it needs.",
+      "visual_direction": "Expert speaking directly to camera with confidence",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "Like supports like. You eat the organ... it feeds that organ.",
+      "visual_direction": "Simple graphic showing organ-to-organ connection",
+      "duration_seconds": 4,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "Primal Queen. Link in bio. Your ancestors knew... now you do too.",
+      "visual_direction": "Final product shot with website/link call-out",
+      "duration_seconds": 5,
+      "emotion": "confident"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of Primal Queen bottle rotating to show label details",
+    "Split screen comparison of synthetic vitamins vs. beef organ capsules",
+    "Simple animated graphic showing 'like supports like' principle - organ to organ",
+    "Before/after style shots suggesting transformation (hair, energy, vitality)"
+  ]
+}

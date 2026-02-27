@@ -1,0 +1,30 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 13,
+  "estimated_seconds": 6,
+  "hooks": [
+    "This is a test hook line."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "This is a test hook line.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "This is the second paragraph for testing.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": []
+}

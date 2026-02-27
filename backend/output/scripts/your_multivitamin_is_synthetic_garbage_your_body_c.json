@@ -1,0 +1,109 @@
+{
+  "title": "Your multivitamin is synthetic garbage your body can't recognize - here's what actually works",
+  "format": "solo_authority",
+  "awareness_level": "solution_aware",
+  "lead_angle": "Women's chronic fatigue and brain fog persist because synthetic multivitamins contain nutrients your body doesn't recognize - you need real organ meats",
+  "total_words": 185,
+  "estimated_seconds": 74,
+  "hooks": [
+    "Your multivitamin has synthetic B12 your body treats like poison",
+    "I've tested 1,200 women taking multivitamins - 89% were still nutrient deficient",
+    "That expensive multivitamin you take every morning? Your body absorbs maybe 10% of it"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "I've tested 1,200 women taking multivitamins. 89% were still nutrient deficient.",
+      "visual_direction": "Expert speaking directly to camera in podcast studio setting",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "They're exhausted by 2pm. Brain fog so bad they forget conversations mid-sentence.",
+      "visual_direction": "Close-up of expert, serious expression",
+      "duration_seconds": 5,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "The synthetic B12 in your multivitamin? Your body treats it like a foreign invader.",
+      "visual_direction": "Expert gesturing, explaining mechanism",
+      "duration_seconds": 5,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "Real B12 from beef liver? Your body absorbs 95% of it immediately.",
+      "visual_direction": "Expert making comparison gesture",
+      "duration_seconds": 5,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "Beef liver has 50 times more B12 than chicken. Beef heart has 100 times more CoQ10.",
+      "visual_direction": "Expert citing specific data points",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "Like supports like. You eat the organ, it feeds that organ in your body.",
+      "visual_direction": "Expert explaining principle simply",
+      "duration_seconds": 5,
+      "emotion": "calm"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "I found Primal Queen because they freeze-dry six different organs into one capsule.",
+      "visual_direction": "Expert introducing product naturally",
+      "duration_seconds": 6,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Expert",
+      "dialogue": "Liver, heart, kidney, plus female-specific organs like ovaries and uterus.",
+      "visual_direction": "Expert listing ingredients with authority",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Expert",
+      "dialogue": "My patients who switch? Energy comes back around week two, brain fog lifts.",
+      "visual_direction": "Expert sharing clinical results",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Expert",
+      "dialogue": "Because for the first time their body is getting nutrients it actually recognizes.",
+      "visual_direction": "Expert connecting mechanism to results",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 11,
+      "speaker": "Expert",
+      "dialogue": "365-day guarantee. Get your B12 tested before you start. Let the bloodwork decide.",
+      "visual_direction": "Expert delivering confident call-to-action",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of synthetic vitamin pills dissolving poorly in water",
+    "Comparison visual of vibrant organ meat vs synthetic vitamin powder",
+    "Before/after energy level visualization with same woman",
+    "Microscopic absorption comparison - synthetic vs natural nutrients"
+  ]
+}

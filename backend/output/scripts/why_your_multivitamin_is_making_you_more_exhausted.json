@@ -1,0 +1,93 @@
+{
+  "title": "Why Your Multivitamin Is Making You More Exhausted",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 158,
+  "estimated_seconds": 52,
+  "hooks": [
+    "If you're dragging yourself to bed by 8pm but wide awake at 3am...",
+    "Your expensive multivitamin is basically candy. And your body knows it.",
+    "I was exhausted for two years straight until I learned this one thing..."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "If you're dragging yourself to bed by 8pm but wide awake at 3am...",
+      "visual_direction": "Close-up of exhausted woman looking at clock showing 3am",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "And your brain feels like it's wrapped in cotton by 2pm every day...",
+      "visual_direction": "Woman staring blankly at computer screen, head in hands",
+      "duration_seconds": 6,
+      "emotion": "tired"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "You're not broken. Your multivitamin is lying to you.",
+      "visual_direction": "Bottle of generic multivitamins being pushed away",
+      "duration_seconds": 5,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "As a functional practitioner, I see this constantly. Synthetic vitamins your body can't even recognize.",
+      "visual_direction": "Medical credentials/certifications on wall, then synthetic vitamin pills",
+      "duration_seconds": 7,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fourteen thousand times more copper than chicken breast. Fourteen thousand.",
+      "visual_direction": "Split screen: pile of chicken vs single piece of beef liver",
+      "duration_seconds": 7,
+      "emotion": "shocked"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "And beef heart? One hundred times more CoQ10 than anything in your kitchen.",
+      "visual_direction": "Beef heart next to various kitchen foods with numbers floating",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "That's why Primal Queen works. Real organs your body actually recognizes and absorbs.",
+      "visual_direction": "Primal Queen bottle with organs graphic, absorption animation",
+      "duration_seconds": 6,
+      "emotion": "educational"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Within three weeks, my brain fog lifted. By week six, I had energy past dinner.",
+      "visual_direction": "Timeline graphic showing weeks 1-6 with energy improvements",
+      "duration_seconds": 6,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "They have a full year guarantee. You literally have nothing to lose except that exhaustion.",
+      "visual_direction": "365-day guarantee badge, then energetic woman working out",
+      "duration_seconds": 7,
+      "emotion": "encouraging"
+    }
+  ],
+  "broll_suggestions": [
+    "Time-lapse of woman going from exhausted to energetic throughout the day",
+    "Microscopic view of synthetic vitamins vs. real organ nutrients being absorbed",
+    "Split-screen comparison of nutrient density: synthetic pills vs. organ meats",
+    "Before/after shots of hair thickness, skin clarity, energy levels",
+    "Ancient vs. modern eating patterns - ancestral foods vs. processed meals"
+  ]
+}

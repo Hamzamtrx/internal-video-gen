@@ -1,0 +1,85 @@
+{
+  "title": "Why I Stopped Taking Multivitamins After 20 Years",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 147,
+  "estimated_seconds": 68,
+  "hooks": [
+    "I took multivitamins for 20 years and still felt exhausted every afternoon",
+    "Your multivitamin might be the reason you're still tired at 2pm",
+    "I found out why synthetic vitamins weren't working for my energy"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I took multivitamins for 20 years and still felt exhausted every afternoon. Turns out, there's a reason why.",
+      "visual_direction": "Host looking directly at camera, casual setting",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "Synthetic vitamins are basically lab-created chemicals your body doesn't recognize. Like trying to fuel a car with fake gas.",
+      "visual_direction": "Host gesturing with hands to explain concept",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Our ancestors ate the whole animal - organs included. Beef liver has 50 times more B12 than chicken.",
+      "visual_direction": "Host pointing to emphasize numbers",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Beef heart contains 100 times more CoQ10 than most foods. Beef liver has 14,000 times more copper than chicken breast.",
+      "visual_direction": "Host counting on fingers for emphasis",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "I started taking Primal Queen's organ supplement - it's six different organs in capsule form, freeze-dried to preserve nutrients.",
+      "visual_direction": "Host holding up supplement bottle",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Within three weeks, my 2pm energy crash disappeared. My brain fog lifted. Even my hair started growing back thicker.",
+      "visual_direction": "Host touching hair, looking energized",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "The principle is simple - like supports like. Real organs support your organs better than synthetic vitamins ever could.",
+      "visual_direction": "Host making connecting gesture with hands",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "They offer a full year money-back guarantee, so there's literally no risk. Link's in my bio.",
+      "visual_direction": "Host pointing toward screen/bio area",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of Primal Queen supplement bottle and capsules",
+    "Split screen comparison showing synthetic vitamin pills vs organ meat",
+    "Time-lapse of woman going from tired to energetic throughout the day",
+    "Animation showing nutrient absorption differences",
+    "Before/after shots focusing on hair thickness and skin clarity"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "unknown_parsed_a73ee42a",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "gender": "female",
+    "age": "early 50s",
+    "hair": "",
+    "clothing": "scrubs",
+    "ethnicity": "Korean",
+    "expression": "calm, confident, slightly authoritative but approachable",
+    "raw_description": "Korean doctor. Wearing Scrubs. Female. Early 50s. Authority"
+  },
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "No dialogue provided - script shows format and targeting strategy only",
+      "speaker": "Female Doctor",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "No dialogue provided - script shows format and targeting strategy only",
+      "speaker": "Male Biohacker",
+      "emotion": "relatable"
+    }
+  ],
+  "hook": "No dialogue provided - script shows format and targeting strategy only",
+  "cta": "No dialogue provided - script shows format and targeting strategy only",
+  "raw_text": "Podcast Script #2\n\nHypothesis:\n\nTargeting those who know about Spermadine and its benefits for longevity, but are unaware of the clinical doses. Using this as an opportunity to indirectly address underdosed products in the industry.\n\nDelivery style:\n\nFemale doctor: Calm, confident, slightly authoritative but approachable.\n\nMale: Relatable, represents the average supplement user who\u2019s tried things and been let down\n\nCreator Style:\n\nPerson one: Korean doctor. Wearing Scrubs. Female. Early 50s. Authority\n\nPerson two: White male, thinks hes a biohacker but hes the opposite. In his early 30s but has signs of aging. Hair receding. Slight wrinkles on forehead.\n\nReference video:\n\nhttps://www.tiktok.com/@steven/video/7372247461403921697?q=doctor%20story&t=1771169652978\n\nAccent: US\nEditing style: Organic style, no full screen b roll. Small pop up images only. Lets try no music for this one, if it sounds flat we can add it.",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_Verso - CB Podcast Script 2 - test.docx"
+}

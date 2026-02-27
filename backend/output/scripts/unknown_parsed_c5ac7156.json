@@ -1,0 +1,45 @@
+{
+  "id": "unknown_parsed_c5ac7156",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "id": "creator_1",
+    "gender": "female",
+    "age": "mid 30s",
+    "hair": "",
+    "clothing": "",
+    "ethnicity": "",
+    "expression": "warm and approachable",
+    "raw_description": "Female doctor: Age 45 but with good skin. Glasses for authority increase\n\nFemale guest: Age early 30\u2019s looks like someone who buys tiktok skin fads. But her skin isnt great, has some light believable skin imperfections",
+    "role": "doctor",
+    "video_style": "podcast"
+  },
+  "creators": [
+    {
+      "id": "creator_1",
+      "gender": "female",
+      "age": "mid 30s",
+      "hair": "",
+      "clothing": "",
+      "ethnicity": "",
+      "expression": "warm and approachable",
+      "raw_description": "Female doctor: Age 45 but with good skin. Glasses for authority increase\n\nFemale guest: Age early 30\u2019s looks like someone who buys tiktok skin fads. But her skin isnt great, has some light believable skin imperfections",
+      "role": "doctor",
+      "video_style": "podcast"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "- Truly believes what she says, as a matter of fact tone.",
+      "speaker": "Doctor",
+      "emotion": "curious",
+      "visual_direction": ""
+    }
+  ],
+  "hook": "- Truly believes what she says, as a matter of fact tone.",
+  "cta": "- Truly believes what she says, as a matter of fact tone.",
+  "raw_text": "Podcast Script #2\n\nHypothesis:\n\nAn authority explaining how all the skincare routines are pointless without deep sleep. She deep dives into the science behind it and viewers (especially females) will come to realise that deep sleep is the main priority. Talks about how people struggle to sleep and what they should use which is a night time ritual (evening being).\n\nDelivery style:\n\nWoman - curious, but also surprised she\u2019s been sold a lie\n\nDr - Truly believes what she says, as a matter of fact tone.\n\nCreator Style:\n\nFemale doctor: Age 45 but with good skin. Glasses for authority increase\n\nFemale guest: Age early 30\u2019s looks like someone who buys tiktok skin fads. But her skin isnt great, has some light believable skin imperfections\n\nReference video \nhttps://vm.tiktok.com/ZNRfYqTpN/\n\nOverlays to have:\n\n\u201cThe skin - sleep connection is mind blowing!\u201d\n\n\u201cPOV: You wasted hundreds on skincare just to find out this\u201d\n\n\u201cSleep does nothing good for your skin. But deep sleep?\u201d\n\n\n\nHook variations to have:\n\n\nV2 - I watched a woman's skin age five years in six months. She had the best skincare routine I'd ever seen.\n\nV3 You can't cream your way out of a sleep problem.\n\nAccent: US\n\nEditing style: Podcast. Use Kanye West runaway as song and have the drop when the solution is introduced. Use the black and white effect, when solution is introduced switch to normal colour.\n\nDont use any full screen b roll until the product is introduced. However in the first half of the video definitely use image b roll for definitions, science, diagrams for the audience.\n\nDR: I'm about to tell you something that'll piss off the entire skincare industry.\n\nThose retinols, those vitamin serums, they\u2019re completely useless if you're not getting deep sleep. Not just sleep. Deep sleep.\n\nWoman: What's the difference?\n\nDR: Everything. Let me explain what's not happening if you're not reaching those deep stages.\n\nBetween 10 PM and 2 AM, when you're in Stage 3 and Stage 4 sleep, that's slow-wave sleep, deep sleep, your body releases a massive surge of growth hormone. We're talking about a 70% increase in human growth hormone.\n\nThat hormone activates fibroblasts. Those are the cells responsible for collagen and elastin synthesis. Without that growth hormone surge, your fibroblasts are dormant. They're not making collagen. They're not repairing elastin. Your skin is literally not regenerating.\n\nWoman: Wait, so even if I'm using collagen creams\u2026\n\nDR: Your body makes collagen during deep sleep. If you're not getting there, you're not making it. Period.\n\nAnd here's the part that really matters. During deep sleep, your glymphatic system activates. That's your brain's waste clearance system. It flushes out inflammatory proteins, oxidative stress markers, all the cellular damage that accumulates during the day.\n\nIf you're not staying in deep sleep long enough. That waste builds up. Chronic inflammation. And inflammation destroys collagen faster than any serum can replace it.\n\nWoman: So my skin is breaking down faster than it's repairing itself.\n\nDR Exactly. And your cortisol is staying elevated because you're not completing proper sleep cycles. High cortisol activates matrix metalloproteinases, those are enzymes that literally chew up collagen and elastin in your skin.\n\nSo you're spending hundreds a year trying to build collagen from the outside, and your body is destroying it from the inside because you're not sleeping deeply enough.\n\nWoman: So what do I do?\n\nDR: You need to support the mechanisms that actually create and sustain deep sleep. Where the repair happens.\n\n[Beat drop, and visual changes from black and white to colour]\n\nThat's why I've been recommending Evening Being. It's a drink you take about 30 minutes before bed and people LOVE IT. Not a pill. It's a nighttime ritual.\n\nWoman: What's in it?\n\nDR: Clinically-studied ingredients at the doses used in the actual research.\n\nIt contains the same 3 gram glycine dose from human trials to help support your body's natural temperature regulation. \n\nIt\u2019s got magtein magnesium L-threonate, a patented form shown to cross the blood-brain barrier and raise brain magnesium levels. It helps support calmness and helps reduce racing thoughts at night.\n\nAffron saffron extract, clinically studied to naturally support your brain's own melatonin production. And helps support serotonin balance so you're cycling through sleep stages more naturally.\n\nAnd AlphaWave L-theanine, shown to support alpha brain wave activity and help reduce perceived stress without causing sedation. And helps support healthy cortisol levels at night.\n\nYou can spend hundreds a month on products that sit on the surface, or you can spend $75 supporting the one process that research shows is crucial for how your skin repairs itself.\n\nI\u2019ll let you choose.",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_Verso - EB Podcast Script 2.docx"
+}

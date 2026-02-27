@@ -1,0 +1,94 @@
+{
+  "title": "Why Your Multivitamin Is Making You Tired",
+  "format": "solo",
+  "awareness_level": "solution_aware",
+  "total_words": 165,
+  "estimated_seconds": 55,
+  "hooks": [
+    "I wasted two years on multivitamins. Here's what my functional doctor never told me.",
+    "Your synthetic multivitamin is literally making your fatigue worse. I'll explain why.",
+    "I threw out every supplement in my cabinet after learning this about women's nutrition."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I wasted two years on multivitamins. Here's what my functional doctor never told me.",
+      "visual_direction": "Close-up of woman looking directly at camera, natural lighting",
+      "duration_seconds": 6,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "You know that 2pm crash where you want to crawl under your desk?",
+      "visual_direction": "B-roll of tired woman at desk, head in hands",
+      "duration_seconds": 5,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "That's because synthetic vitamins aren't actually absorbed. Your body doesn't recognize them.",
+      "visual_direction": "Animation showing synthetic vitamins being rejected by cells",
+      "duration_seconds": 6,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "But what's wild is beef liver has fourteen thousand times more copper than chicken.",
+      "visual_direction": "Split screen comparison showing beef liver vs chicken breast",
+      "duration_seconds": 6,
+      "emotion": "shocked"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Beef heart has a hundred times more CoQ10 than most foods you're eating.",
+      "visual_direction": "Close-up of beef heart supplement capsules",
+      "duration_seconds": 5,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Like supports like. Real organs support your organs. Your ancestors knew this.",
+      "visual_direction": "Historical imagery of traditional eating, then modern woman",
+      "duration_seconds": 6,
+      "emotion": "wise"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "Primal Queen puts six grass-fed organs in one capsule. Freeze-dried, not synthetic.",
+      "visual_direction": "Product shot showing capsules and ingredient list",
+      "duration_seconds": 6,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Within three weeks, my brain fog lifted. By week six, I stopped needing afternoon coffee.",
+      "visual_direction": "Before/after style shots of energetic woman working",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "They have a full year guarantee. Nothing to lose except that exhaustion.",
+      "visual_direction": "Woman looking energetic, website/guarantee text overlay",
+      "duration_seconds": 5,
+      "emotion": "encouraging"
+    }
+  ],
+  "broll_suggestions": [
+    "Time-lapse of woman's energy levels throughout the day - starting tired, becoming energetic",
+    "Split-screen comparison animations of synthetic vs. natural nutrient absorption",
+    "Close-up shots of grass-fed cattle grazing in pastoral settings",
+    "Historical footage or illustrations of traditional cultures eating organ meats",
+    "Microscopic animation of nutrients being absorbed by cells",
+    "Product lifestyle shots with natural lighting and organic styling"
+  ]
+}

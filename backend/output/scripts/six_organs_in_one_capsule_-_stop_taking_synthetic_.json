@@ -1,0 +1,70 @@
+{
+  "title": "Six organs in one capsule - stop taking synthetic vitamins that don't work",
+  "format": "solo_authority",
+  "awareness_level": "most_aware",
+  "lead_angle": "Your synthetic multivitamins aren't working because your body needs real organs, not lab-made vitamins",
+  "total_words": 78,
+  "estimated_seconds": 39,
+  "hooks": [
+    "This beef organ capsule has six female-specific organs. Liver, heart, kidney, ovaries, uterus, fallopian tubes.",
+    "Six organs in one capsule. The nutrients your synthetic multivitamin can't deliver.",
+    "Your multivitamin has zero organs in it. This has six. All female-specific."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Your multivitamin... has zero organs in it. This has six.",
+      "visual_direction": "Close-up of expert holding multivitamin bottle, then Primal Queen bottle",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Fifty-five dollars. 365-day guarantee. Six organs your body actually recognizes.",
+      "visual_direction": "Product shot showing price and guarantee text overlay",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Liver, heart, kidney... ovaries, uterus, fallopian tubes. Like supports like.",
+      "visual_direction": "Animation showing each organ mentioned",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "My patients? Energy back by week two. Hair stops shedding by week three.",
+      "visual_direction": "Before/after testimonial photos or video clips",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "Synthetic vitamins your body fights. Real organs... it just takes them in.",
+      "visual_direction": "Split screen: synthetic pills vs. organ capsules",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "We're running low on inventory. Primal Queen, link in bio.",
+      "visual_direction": "Product shot with website URL and urgency text overlay",
+      "duration_seconds": 5,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of colorful synthetic multivitamin pills spilling out",
+    "Primal Queen capsules next to images of grass-fed cattle",
+    "Split screen comparison of synthetic lab vs. natural grassland",
+    "Women touching their hair, looking tired, then energetic transformation",
+    "Product packaging showing 365-day guarantee prominently"
+  ]
+}

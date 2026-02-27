@@ -1,0 +1,94 @@
+{
+  "title": "Why Your Multivitamin Is Actually Making You More Tired",
+  "format": "solo",
+  "awareness_level": "solution_aware",
+  "total_words": 165,
+  "estimated_seconds": 75,
+  "hooks": [
+    "Your multivitamin might be the reason you're still exhausted at 2pm",
+    "I stopped taking synthetic vitamins and my energy completely changed",
+    "Here's why your body can't actually absorb most multivitamins"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "Your multivitamin might be the reason you're still exhausted at 2pm every single day.",
+      "visual_direction": "Host speaking directly to camera, casual but serious tone",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "I used to take iron pills, biotin, B12 - the whole cabinet full of supplements.",
+      "visual_direction": "Host gesturing, looking frustrated remembering past experience",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "But here's what nobody tells you - your body barely absorbs synthetic vitamins at all.",
+      "visual_direction": "Host leaning forward, sharing important information",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fifty times more B12 than chicken, and your body actually recognizes it.",
+      "visual_direction": "Host explaining with hand gestures for emphasis on numbers",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Primal Queen gives you six different beef organs in one capsule - liver, heart, kidney, ovaries.",
+      "visual_direction": "Host counting on fingers, explaining the product simply",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "It's like supports like - real organs supporting your organs, not lab-made chemicals.",
+      "visual_direction": "Host using simple hand gestures to illustrate the concept",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "Within two weeks, I stopped crashing in the afternoon. My brain fog cleared up.",
+      "visual_direction": "Host speaking more energetically, showing positive change",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Hair started growing back thicker. Even my periods became more regular, which was huge for me.",
+      "visual_direction": "Host touching hair, speaking more personally about results",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "They have a full year money-back guarantee, so there's really no risk to try it.",
+      "visual_direction": "Host speaking confidently about the offer, reassuring tone",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of Primal Queen supplement bottle and capsules",
+    "Split screen comparison of synthetic vitamins vs. beef organ capsules",
+    "Before/after style shots showing energy levels throughout the day",
+    "Quick cuts of healthy, energetic women going about their day",
+    "Close-up of beef organs (liver, heart) in their natural state",
+    "Animation showing nutrient absorption comparison"
+  ]
+}

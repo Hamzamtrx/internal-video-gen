@@ -1,0 +1,93 @@
+{
+  "title": "Why Your Multivitamin Is Making You More Tired",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 168,
+  "estimated_seconds": 52,
+  "hooks": [
+    "If you're exhausted by 2pm despite taking multivitamins, your body's rejecting fake nutrients.",
+    "I wasted three years on synthetic vitamins while my hair fell out in clumps.",
+    "Your iron pills aren't working because your body thinks they're poison."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "If you're exhausted by 2pm despite taking multivitamins, your body's rejecting fake nutrients.",
+      "visual_direction": "Close-up of tired woman at desk, head in hands, vitamin bottle visible",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "As a functional practitioner, I see this daily. Synthetic B12 can't compete.",
+      "visual_direction": "Professional woman speaking directly to camera, confident posture",
+      "duration_seconds": 5,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "You've probably heard eat your vitamins... but what you haven't heard is why.",
+      "visual_direction": "Transition shot, hands holding colorful pills vs. natural food",
+      "duration_seconds": 6,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Your body recognizes real beef liver. It has fifty times more B12 than chicken.",
+      "visual_direction": "Split screen comparison: beef liver vs. chicken breast with numbers",
+      "duration_seconds": 6,
+      "emotion": "educational"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Beef heart delivers one hundred times more CoQ10. Your cells actually get fed.",
+      "visual_direction": "Animation showing cellular energy production, vibrant colors",
+      "duration_seconds": 6,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "That's why women see their brain fog lift within the first few weeks.",
+      "visual_direction": "Before/after style shots of woman looking clear and energized",
+      "duration_seconds": 5,
+      "emotion": "hopeful"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "By week three, you'll notice your afternoon crash just... doesn't happen anymore.",
+      "visual_direction": "Woman working energetically at 3pm, clock visible showing time",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Primal Queen's beef organs gave me my life back. Three sixty five day guarantee.",
+      "visual_direction": "Product shot with guarantee badge, confident testimonial style",
+      "duration_seconds": 6,
+      "emotion": "grateful"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "Nothing to lose except that three PM energy crash.",
+      "visual_direction": "Final shot of energized woman, product bottle, call to action text",
+      "duration_seconds": 4,
+      "emotion": "encouraging"
+    }
+  ],
+  "broll_suggestions": [
+    "Time-lapse of woman's energy throughout day - morning fresh, 2pm crash, evening exhaustion",
+    "Microscopic animation showing synthetic vs. natural nutrient absorption in cells",
+    "Split-screen nutrient density comparisons with dramatic number overlays",
+    "Before/after shots of clear skin, thick hair, bright eyes",
+    "Product shots with freeze-dried organ capsules spilling out"
+  ]
+}

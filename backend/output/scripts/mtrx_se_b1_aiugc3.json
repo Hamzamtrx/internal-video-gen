@@ -1,0 +1,91 @@
+{
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "No b roll is necessary",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "Other than a before and after image",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "This shade matches my forehead . This shade matches my cheeks . And this one is specifically for the dark patches around my mouth and jawline . That's three concealers before I've even touched foundation.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "And foundation? Don't get me started. I can't pick ONE shade because my face isn't one color anymore. My dark spots made sure of that. So every morning I'm out here color correcting, layering, blending, setting, spending 45 minutes just to look like I have one even skin tone.",
+      "speaker": "Expert",
+      "emotion": "serious",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "Three weeks ago my girl told me to stop covering and start correcting. She put me on SEORA Korean Brightening Cream . And I almost didn't listen because I've been let down before by all those creams on TikTok. But it has a 60 day money back guarantee, so I just thought imma give it a shot, I\u2019ve got nothing to lose right?",
+      "speaker": "Expert",
+      "emotion": "urgent",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "But girl, look at me now. These days I\u2019m cancelling dates on men that look like Michael B Jordan. Three weeks in and I walked into Sephora and matched ONE foundation shade across my entire face. One. Do you understand how rare that is? I don\u2019t even have makeup on right now and my skin is clear, look at this .",
+      "speaker": "Expert",
+      "emotion": "urgent",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "Imma link this down below cos you ladies need to try this.",
+      "speaker": "Expert",
+      "emotion": "urgent",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "Sat in the car, using plenty of hand gestures so she dont look static.",
+      "speaker": "Expert",
+      "emotion": "serious",
+      "visual_direction": "",
+      "style": "podcast",
+      "scene_type": "main"
+    }
+  ],
+  "creators": [
+    {
+      "id": "creator_1",
+      "gender": "female",
+      "age": "mid 40s",
+      "hair": "",
+      "clothing": "",
+      "ethnicity": "black",
+      "expression": "warm and approachable",
+      "raw_description": "Creator Needed\r\n\tBlack woman mid 40s, no make up on, natural beauty with no dark spots\r\n\r\n\r\n\tItems needed If In-House\r\n\tN/a\r\n\r\n\r\n\tAttire for the AI Avatar Or In-house\r\n\tn/a",
+      "video_style": "animated"
+    }
+  ],
+  "title": "MTRX_SE_B1_AIUGC3",
+  "format": "solo_authority"
+}

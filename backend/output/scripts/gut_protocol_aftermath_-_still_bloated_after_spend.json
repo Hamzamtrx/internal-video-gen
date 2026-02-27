@@ -1,0 +1,69 @@
+{
+  "title": "Gut Protocol Aftermath - Still Bloated After Spending $400 on Probiotics",
+  "format": "solo_authority",
+  "awareness_level": "solution_aware",
+  "lead_angle": "Expensive gut healing protocols fail because they don't address the nutrient deficiencies that actually make stomach acid",
+  "total_words": 92,
+  "estimated_seconds": 35,
+  "hooks": [
+    "I followed every gut healing protocol, spent $400 on probiotics and collagen... still bloated because I was missing the nutrients that make stomach acid.",
+    "Bone broth. Probiotics. L-glutamine. $400 later... still can't digest a salad without bloating like I'm six months pregnant.",
+    "You healed your gut on paper... spent hundreds on supplements. So why does a piece of chicken still sit in your stomach for hours?"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Bone broth. Probiotics. L-glutamine. Four hundred dollars later... still can't digest a salad?",
+      "visual_direction": "Expert speaking directly to camera in podcast setting, looking disappointed",
+      "duration_seconds": 5,
+      "emotion": "disappointed"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "I've treated thousands of women. The gut healing industry missed something... you need stomach acid!",
+      "visual_direction": "Close-up of expert, leaning forward with authority",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Your stomach can't break down protein without zinc. Can't absorb B12 without intrinsic factor.",
+      "visual_direction": "Expert gesturing to emphasize the mechanism",
+      "duration_seconds": 5,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "I told patients to eat beef liver for these nutrients. Nobody could stomach it!",
+      "visual_direction": "Expert shaking head with understanding",
+      "duration_seconds": 4,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "That's why I recommend Primal Queen. Six beef organs freeze-dried... nutrients your gut actually needs.",
+      "visual_direction": "Expert holding product confidently",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "My patients digest meals without bloating by week four. 365-day guarantee... your gut will decide.",
+      "visual_direction": "Expert looking directly at camera with confidence",
+      "duration_seconds": 6,
+      "emotion": "calm"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of expensive probiotic bottles and gut healing supplements",
+    "Woman looking frustrated while holding her bloated stomach after eating",
+    "Primal Queen capsules next to fresh beef organs",
+    "Before/after shots of flat stomach vs bloated stomach"
+  ]
+}

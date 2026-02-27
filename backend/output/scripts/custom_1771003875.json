@@ -1,0 +1,46 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 48,
+  "estimated_seconds": 19,
+  "hooks": [
+    "There's something called the pregnenolone steal. It's why you're exhausted no matter what supplement you take."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "There's something called the pregnenolone steal. It's why you're exhausted no matter what supplement you take.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "She'd been dealing with the same thing I see in my patients.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 5,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Exhausted. Brain fog. Weight going up and down like a seesaw.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "She started eating raw beef liver and everything changed.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 4,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": []
+}

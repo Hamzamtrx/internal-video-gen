@@ -1,0 +1,71 @@
+{
+  "id": "unknown_parsed_82451d9c",
+  "brand_id": "unknown",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "id": "creator_1",
+    "gender": "male",
+    "age": "mid 30s",
+    "hair": "",
+    "clothing": "medical scrubs",
+    "ethnicity": "korean",
+    "expression": "warm and approachable",
+    "raw_description": "Korean male doctor, mid 30s-40s, glasses, scrubs or white coat.",
+    "role": "doctor"
+  },
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "Melatonin is making your insomnia worse. I can prove it.",
+      "speaker": "Expert",
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "Every night you take it, you're digging the hole deeper. Because melatonin is useless for the problem you actually have. And it's creating a new one.",
+      "speaker": "Expert",
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "Your pineal gland, which is the tiny gland in your brain responsible for sleep, naturally produces about half a milligram of melatonin each night. All that does is tell your body it's dark outside. That's it. It doesn't generate sleep. It doesn't keep you asleep.",
+      "speaker": "Expert",
+      "emotion": "educational"
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "Now that supplement you're taking, 5 milligrams, 10 milligrams, some of you are on 15, that's up to 30 times what your brain makes on its own. When you flood your system with that much, your pineal gland shuts down. It stops producing. Why would it make melatonin when you're dumping it in from the outside?",
+      "speaker": "Expert",
+      "emotion": "concerned"
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "So after a few months, you can't sleep without it. You didn't fix your sleep. You created a dependency. And the thing that was actually keeping you up at night? You never touched it.",
+      "speaker": "Expert",
+      "emotion": "direct"
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "Because the real issue was never falling asleep. It's the 2 AM wake-up. The 3 AM racing mind. That's four things failing at once, core body temperature rising when it shouldn't, brain magnesium too low to calm your nervous system, cortisol spiking in the early hours, and emotional reactivity turning every micro-disruption into a full wake-up.",
+      "speaker": "Expert",
+      "emotion": "explanatory"
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "So when my patients ask me what actually works, I point them to the research. And there are four specific ingredients, at four specific doses, that map directly to those four problems. Glycine helps lower your core body temperature within 30 minutes. Magnesium L-threonate, the only form that crosses the blood-brain barrier, helps quieten the racing thoughts. L-theanine helps drop cortisol and helps calming alpha brain waves. And saffron extract helps reduce nighttime awakenings by regulating serotonin.",
+      "speaker": "Expert",
+      "emotion": "professional"
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "That's not a supplement stack I put together. That's a formula called Evening Being by Verso. It's formulated with clinically studied ingredients and research-backed doses used in human trials. No sedation. No dependency. No groggy mornings. Stop poisoning your pineal gland. Start letting your brain do its job.",
+      "speaker": "Expert",
+      "emotion": "confident"
+    }
+  ],
+  "hook": "Melatonin is making your insomnia worse. I can prove it.",
+  "cta": "That's not a supplement stack I put together. That's a formula called Evening Being by Verso. It's formulated with clinically studied ingredients and research-backed doses used in human trials. No sedation. No dependency. No groggy mornings. Stop poisoning your pineal gland. Start letting your brain do its job.",
+  "raw_text": "VSL Script #1\n\nHypothesis:\n\nPeople taking melatonin don't realise it's shutting down their brain's ability to make it naturally through their pineal gland. Show them how that works, then show them what actually fixes the 3AM wake ups.\n\nDelivery style:\n\nSpeaks like he's sat across from you in his office, not like he's recording content. Unhurried, direct, a bit frustrated that the supplement industry keeps getting away with this.\n\n\nCreator Style:\n\nKorean male doctor, mid 30s-40s, glasses, scrubs or white coat.\n\nReference video\n\nhttps://app.frame.io/player/0d65bc98-2367-4974-ae05-5b2fd062d957\n\nOverlays to have:\n\nDon\u2019t fall into the sleep supplement trap\n\nWhy you REALLY wake up at 3am\n\nYou're shutting down your own pineal gland\n\nMelatonin was never the answer\n\n\nHook variations to have:\n\nV2 - I took my patients off melatonin. Every single one of them started sleeping better.\n\nV3 - The most popular sleep supplement in America is shutting down your brain's ability to sleep\n\nV4 - You're poisoning yourself slowly by your own sleep supplement\n\nV5 - Melatonin doesn't help you stay asleep. It never did. It was never designed to\n\nAccent: US\n\nEditing style: Lets add music to this. And a combination of 50/50 b roll, full screen videos and pop up images. Add a CTA too.\n\nB roll to show:\n\nMelatonin\n\nPeople waking up in the night\n\nPineal gland b roll\n\nShow clinical study of pineal gland  producing its own melatonin\n\nMelatonin supplements\n\nBody core temp rising\n\nNervous system active\n\nCortisol rising\n\nShow the active ingredients\n\nShow clinical studies\n\nMelatonin is making your insomnia worse. I can prove it.\n\nEvery night you take it, you're digging the hole deeper. Because melatonin is useless for the problem you actually have. And it's creating a new one.\n\nYour pineal gland, which is the tiny gland in your brain responsible for sleep, naturally produces about half a milligram of melatonin each night. All that does is tell your body it's dark outside. That's it. It doesn't generate sleep. It doesn't keep you asleep.\n\nNow that supplement you're taking, 5 milligrams, 10 milligrams, some of you are on 15, that's up to 30 times what your brain makes on its own.\n\nWhen you flood your system with that much, your pineal gland shuts down. It stops producing. Why would it make melatonin when you're dumping it in from the outside?\n\nSo after a few months, you can't sleep without it. You didn't fix your sleep. You created a dependency. And the thing that was actually keeping you up at night? You never touched it.\n\nBecause the real issue was never falling asleep. It's the 2 AM wake-up. The 3 AM racing mind. That's four things failing at once, core body temperature rising when it shouldn't, brain magnesium too low to calm your nervous system, cortisol spiking in the early hours, and emotional reactivity turning every micro-disruption into a full wake-up.\n\nSo when my patients ask me what actually works, I point them to the research. And there are four specific ingredients, at four specific doses, that map directly to those four problems\n\nGlycine helps lower your core body temperature within 30 minutes. Magnesium L-threonate, the only form that crosses the blood-brain barrier, helps quieten the racing thoughts. L-theanine helps drop cortisol and helps calming alpha brain waves. And saffron extract helps reduce  nighttime awakenings by regulating serotonin.\n\nThat's not a supplement stack I put together. That's a formula called Evening Being by Verso. \nIt\u2019s formulated with clinically studied ingredients and research-backed doses used in human trials\n\nNo sedation. No dependency. No groggy mornings.\n\nStop poisoning your pineal gland. Start letting your brain do its job.\n\n.",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_Verso - EB VSL Script 1.docx"
+}

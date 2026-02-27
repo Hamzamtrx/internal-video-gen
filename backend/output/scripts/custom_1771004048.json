@@ -1,0 +1,22 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 20,
+  "estimated_seconds": 8,
+  "hooks": [
+    "Line one of the script here.\nLine two of the script.\nLine three goes here.\nLine four is the last."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Line one of the script here.\nLine two of the script.\nLine three goes here.\nLine four is the last.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 8,
+      "emotion": "authoritative"
+    }
+  ],
+  "broll_suggestions": []
+}

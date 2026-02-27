@@ -1,0 +1,85 @@
+{
+  "title": "The Real Reason Your Iron Pills Aren't Working",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 156,
+  "estimated_seconds": 52,
+  "hooks": [
+    "If you're dragging yourself to bed at 8pm but still waking up dead...",
+    "Your multivitamin is basically expensive pee. And your iron pills? Making you constipated for nothing.",
+    "I used to fall asleep standing up at my kid's soccer games. Turns out my problem wasn't laziness."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "If you're dragging yourself to bed at 8pm but still waking up dead...",
+      "visual_direction": "Host looking directly at camera, tired expression",
+      "duration_seconds": 6,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "You're not broken. Your synthetic vitamins just can't do the job.",
+      "visual_direction": "Host holding up generic multivitamin bottle, dismissive gesture",
+      "duration_seconds": 6,
+      "emotion": "reassuring"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Your great grandmother ate the whole animal. We eat muscle meat and wonder why we're dying.",
+      "visual_direction": "Host gesturing, talking with hands",
+      "duration_seconds": 7,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fifty times more B12 than chicken. Heart has a hundred times more CoQ10.",
+      "visual_direction": "Host counting on fingers, emphasizing numbers",
+      "duration_seconds": 7,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "But eating raw liver? No thanks. That's why I take Primal Queen.",
+      "visual_direction": "Host making disgusted face, then holding up supplement bottle",
+      "duration_seconds": 6,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Six organs freeze-dried into capsules. Like supports like - your body actually recognizes it.",
+      "visual_direction": "Host tapping supplement bottle, pointing to self",
+      "duration_seconds": 7,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "Week two, I wasn't crashing at 2pm. Week four, my brain fog lifted completely.",
+      "visual_direction": "Host looking energized, touching temple",
+      "duration_seconds": 7,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Three sixty five day guarantee. Literally nothing to lose except that afternoon death spiral.",
+      "visual_direction": "Host pointing at camera, slight smile",
+      "duration_seconds": 6,
+      "emotion": "confident"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of synthetic vitamin pills vs. natural organ meat",
+    "Time-lapse of woman going from exhausted to energized throughout the day",
+    "Split screen comparison of nutrient density charts",
+    "Historical footage or images of traditional eating practices",
+    "Close-up of Primal Queen supplement bottle and capsules"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Why I Threw Out My Multivitamin After Learning This",
+  "format": "solo",
+  "awareness_level": "problem_aware",
+  "total_words": 167,
+  "estimated_seconds": 75,
+  "hooks": [
+    "I used to take 6 different supplements and still felt exhausted by 2pm",
+    "My hair was falling out despite taking biotin for months",
+    "I discovered why synthetic vitamins barely work for women"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I used to take six different supplements and still felt exhausted by 2pm every single day.",
+      "visual_direction": "Host looking tired, holding multiple supplement bottles",
+      "duration_seconds": 8,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "Turns out synthetic vitamins are barely absorbed. Our ancestors ate the whole animal, especially organs.",
+      "visual_direction": "Host explaining with hand gestures, looking more engaged",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Beef liver has fifty times more B12 than chicken. Heart has a hundred times more CoQ10.",
+      "visual_direction": "Host showing comparison charts or graphics",
+      "duration_seconds": 8,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "I started taking Primal Queen - it's freeze-dried beef organs including ovaries and uterus for women.",
+      "visual_direction": "Host holding Primal Queen bottle, looking optimistic",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "Within three weeks my energy was steady all day. My hair stopped falling out too.",
+      "visual_direction": "Host touching her hair, looking satisfied and energetic",
+      "duration_seconds": 8,
+      "emotion": "satisfied"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "The like supports like principle - real organs supporting your organs. Makes total sense when you think about it.",
+      "visual_direction": "Host gesturing to emphasize the concept, nodding",
+      "duration_seconds": 8,
+      "emotion": "casual"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "They have a full year money-back guarantee. I threw out all my other supplements after month two.",
+      "visual_direction": "Host looking confident, maybe gesture toward trash or supplements",
+      "duration_seconds": 8,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Check out Primal Queen if you're tired of feeling tired. Your body will thank you.",
+      "visual_direction": "Host speaking directly to camera with genuine recommendation tone",
+      "duration_seconds": 7,
+      "emotion": "sincere"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of various synthetic vitamin bottles scattered on a counter",
+    "Split screen comparison showing nutrient density charts - beef liver vs chicken",
+    "Time-lapse of woman looking energetic throughout the day instead of crashing at 2pm",
+    "Close-up of Primal Queen capsules next to fresh organ meats",
+    "Before/after shots of hair thickness and shine",
+    "Woman confidently throwing old supplements in trash"
+  ]
+}

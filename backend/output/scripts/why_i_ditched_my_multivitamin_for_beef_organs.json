@@ -1,0 +1,102 @@
+{
+  "title": "Why I Ditched My Multivitamin for Beef Organs",
+  "format": "solo",
+  "awareness_level": "solution_aware",
+  "total_words": 178,
+  "estimated_seconds": 82,
+  "hooks": [
+    "I was taking seven different supplements every morning and still felt exhausted by 2pm",
+    "My hair was falling out despite taking biotin, iron pills, and a premium multivitamin",
+    "Turns out my body wasn't absorbing any of those synthetic vitamins I was spending $200 a month on"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Solo",
+      "dialogue": "I was taking seven different supplements every morning and still felt exhausted by 2pm.",
+      "visual_direction": "Host holding multiple supplement bottles, looking tired",
+      "duration_seconds": 8,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Solo",
+      "dialogue": "Hair falling out, brain fog, irregular periods - despite spending like $200 a month on vitamins.",
+      "visual_direction": "Host gesturing to hair, looking confused",
+      "duration_seconds": 8,
+      "emotion": "frustrated"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Solo",
+      "dialogue": "Then I learned something that blew my mind - synthetic vitamins have like 5% absorption rates.",
+      "visual_direction": "Host looking surprised, leaning forward",
+      "duration_seconds": 8,
+      "emotion": "surprised"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Solo",
+      "dialogue": "But beef liver? It has fifty times more B12 than chicken. Heart has one hundred times more CoQ10.",
+      "visual_direction": "Host counting on fingers, emphasizing numbers",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Solo",
+      "dialogue": "So I tried Primal Queen's beef organ capsules - liver, heart, kidney, even ovaries and uterus.",
+      "visual_direction": "Host holding Primal Queen bottle",
+      "duration_seconds": 8,
+      "emotion": "curious"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Solo",
+      "dialogue": "Week one, my afternoon crashes stopped. Week three, my hair stylist noticed new growth.",
+      "visual_direction": "Host touching hair, looking amazed",
+      "duration_seconds": 8,
+      "emotion": "excited"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Solo",
+      "dialogue": "It's like supports like - your body actually recognizes and uses these real nutrients.",
+      "visual_direction": "Host gesturing to explain concept",
+      "duration_seconds": 8,
+      "emotion": "explaining"
+    },
+    {
+      "scene_number": 8,
+      "speaker": "Solo",
+      "dialogue": "Six organs in one capsule, freeze-dried to keep all the nutrients intact.",
+      "visual_direction": "Host showing capsule, then bottle",
+      "duration_seconds": 8,
+      "emotion": "informative"
+    },
+    {
+      "scene_number": 9,
+      "speaker": "Solo",
+      "dialogue": "I went from seven supplements to one. And they offer a full year money-back guarantee.",
+      "visual_direction": "Host holding up one finger, then showing bottle confidently",
+      "duration_seconds": 8,
+      "emotion": "confident"
+    },
+    {
+      "scene_number": 10,
+      "speaker": "Solo",
+      "dialogue": "Check out Primal Queen if you're tired of wasting money on vitamins that don't work.",
+      "visual_direction": "Host speaking directly to camera with conviction",
+      "duration_seconds": 8,
+      "emotion": "sincere"
+    }
+  ],
+  "broll_suggestions": [
+    "Close-up shots of various synthetic vitamin bottles scattered on counter",
+    "Split screen showing synthetic vitamin vs. freeze-dried organ capsule",
+    "Time-lapse of woman's hair growth over weeks",
+    "Infographic showing absorption rate comparisons",
+    "Close-up of Primal Queen bottle with ingredient list visible",
+    "Woman looking energetic and focused at work desk"
+  ]
+}

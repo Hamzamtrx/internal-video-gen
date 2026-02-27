@@ -1,0 +1,46 @@
+{
+  "title": "Custom Script",
+  "format": "solo_authority",
+  "awareness_level": "custom",
+  "lead_angle": "Custom script",
+  "total_words": 11,
+  "estimated_seconds": 12,
+  "hooks": [
+    "Line one of script."
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "Line one of script.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "Line two here.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "Line three.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "serious"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "Line four.",
+      "visual_direction": "Speaking directly to camera",
+      "duration_seconds": 3,
+      "emotion": "urgent"
+    }
+  ],
+  "broll_suggestions": []
+}

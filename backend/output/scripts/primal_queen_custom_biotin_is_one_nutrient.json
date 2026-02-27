@@ -1,0 +1,73 @@
+{
+  "id": "primal_queen_custom_biotin_is_one_nutrient",
+  "brand_id": "primal_queen",
+  "format_type": "custom",
+  "awareness": "custom",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "Biotin is one nutrient. Your hair follicle needs twelve.",
+      "speaker": "Expert",
+      "emotion": "authoritative",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "Zinc for the follicle structure. Iron to carry oxygen to the scalp. B12 for cell turnover. Copper to build the hair strand. Vitamin A to produce sebum.",
+      "speaker": "Expert",
+      "emotion": "passionate",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "When you're low on all of them and you take one, nothing happens. Your follicle is still starving.",
+      "speaker": "Expert",
+      "emotion": "empathetic",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "This is why women in Asia kept thick hair into their seventies. They weren't taking supplements. They were eating liver, heart, kidney. The full stack.",
+      "speaker": "Expert",
+      "emotion": "confident",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 5,
+      "dialogue": "And women in America are just now figuring this out.",
+      "speaker": "Expert",
+      "emotion": "urgent",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 6,
+      "dialogue": "A woman named Shelby freeze-dried six organs into capsules. Liver for B12 and vitamin A. Heart for CoQ10. It's called Primal Queen.",
+      "speaker": "Expert",
+      "emotion": "revealing",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 7,
+      "dialogue": "I started recommending it to patients whose hair wouldn't stop shedding.",
+      "speaker": "Expert",
+      "emotion": "authoritative",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 8,
+      "dialogue": "One of them texted me at month four. She said she hadn't cleaned hair out of her drain in weeks. And these little baby hairs were coming in around her temples - first time in six years.",
+      "speaker": "Expert",
+      "emotion": "passionate",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 9,
+      "dialogue": "If biotin isn't working, Primal Queen is probably why it'll start.",
+      "speaker": "Expert",
+      "emotion": "empathetic",
+      "visual_direction": ""
+    }
+  ],
+  "hook": "Biotin is one nutrient. Your hair follicle needs twelve.",
+  "cta": "If biotin isn't working, Primal Queen is probably why it'll start."
+}

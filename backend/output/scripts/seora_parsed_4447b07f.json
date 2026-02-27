@@ -1,0 +1,75 @@
+{
+  "id": "seora_parsed_4447b07f",
+  "brand_id": "seora",
+  "format_type": "parsed",
+  "awareness": "custom",
+  "creator_spec": {
+    "id": "him",
+    "gender": "male",
+    "age": "mid 30s",
+    "hair": "",
+    "clothing": "smart professional attire",
+    "ethnicity": "",
+    "expression": "warm and approachable",
+    "raw_description": "Creator Needed\n\nOne guy looking similar to this, but dressed smart not in scrubs. Similar clothing to ref video",
+    "video_style": "podcast"
+  },
+  "creators": [
+    {
+      "id": "him",
+      "gender": "male",
+      "age": "mid 30s",
+      "hair": "",
+      "clothing": "smart professional attire",
+      "ethnicity": "",
+      "expression": "warm and approachable",
+      "raw_description": "Creator Needed\n\nOne guy looking similar to this, but dressed smart not in scrubs. Similar clothing to ref video",
+      "video_style": "podcast"
+    },
+    {
+      "id": "her",
+      "gender": "female",
+      "age": "early 40s",
+      "hair": "",
+      "clothing": "smart professional attire",
+      "ethnicity": "black",
+      "expression": "warm and approachable",
+      "raw_description": "black woman founder in her early 40s. Dressed smart too.",
+      "video_style": "podcast"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "dialogue": "Two years ago I flew to Seoul because I'd spent over a decade trying to fix my dark spots and nothing in America worked.",
+      "speaker": "Her",
+      "emotion": "curious",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 2,
+      "dialogue": "She walked into my clinic and showed me everything she'd been using. And I told her the same thing I tell every patient.",
+      "speaker": "Him",
+      "emotion": "authoritative",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 3,
+      "dialogue": "And I looked at him and said so why doesn't this exist for Black women?",
+      "speaker": "Her",
+      "emotion": "surprised",
+      "visual_direction": ""
+    },
+    {
+      "scene_number": 4,
+      "dialogue": "And that question bothered me. Because she was right.",
+      "speaker": "Him",
+      "emotion": "passionate",
+      "visual_direction": ""
+    }
+  ],
+  "hook": "Two years ago I flew to Seoul because I'd spent over a decade trying to fix my dark spots and nothing in America worked.",
+  "cta": "And that question bothered me. Because she was right.",
+  "raw_text": "Creator Needed\n\nOne guy looking similar to this, but dressed smart not in scrubs. Similar clothing to ref video\n\nAnd a black woman founder in her early 40s. Dressed smart too.\n\nHER: Two years ago I flew to Seoul because I'd spent over a decade trying to fix my dark spots and nothing in America worked.\n\nHIM: She walked into my clinic and showed me everything she'd been using. And I told her the same thing I tell every patient.\n\nHER: And I looked at him and said so why doesn't this exist for Black women?\n\nHIM: And that question bothered me. Because she was right.\n",
+  "source_file": "/Users/hss/Projects/mtrx-video/backend/output/temp_test_stage_script.txt"
+}

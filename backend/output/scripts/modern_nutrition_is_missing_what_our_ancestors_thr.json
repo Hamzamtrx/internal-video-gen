@@ -1,0 +1,78 @@
+{
+  "title": "Modern nutrition is missing what our ancestors thrived on for thousands of years",
+  "format": "solo_authority",
+  "awareness_level": "solution_aware",
+  "lead_angle": "You're eating organic everything but still feeling weak because modern foods lack the nutrient density our great-grandmothers got naturally",
+  "total_words": 92,
+  "estimated_seconds": 35,
+  "hooks": [
+    "I ate organic everything and still felt like garbage... because I was missing what our great-grandmothers ate without thinking twice.",
+    "You're buying the best organic food money can buy... and you're still exhausted by 2pm. What are we missing?",
+    "Our ancestors never took multivitamins... yet they had more energy at fifty than we do at thirty. What changed?"
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "speaker": "Expert",
+      "dialogue": "I ate organic everything and still felt like garbage... because I was missing what our great-grandmothers ate without thinking twice.",
+      "visual_direction": "Expert speaking directly to camera in podcast setting, slight head shake of disbelief",
+      "duration_seconds": 5,
+      "emotion": "enlightened"
+    },
+    {
+      "scene_number": 2,
+      "speaker": "Expert",
+      "dialogue": "They ate the whole animal. Liver, heart, kidney... the most nutrient-dense parts. We throw them away!",
+      "visual_direction": "Expert gesturing with slight emphasis, showing contrast between past and present",
+      "duration_seconds": 5,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 3,
+      "speaker": "Expert",
+      "dialogue": "So you take synthetic multivitamins... biotin, collagen, iron pills. None of it works because your body doesn't recognize it!",
+      "visual_direction": "Expert counting on fingers, then dismissive hand gesture",
+      "duration_seconds": 5,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 4,
+      "speaker": "Expert",
+      "dialogue": "I told my patients to eat beef liver weekly. Nobody could stomach it... one bite and they're done.",
+      "visual_direction": "Expert shaking head with understanding smile",
+      "duration_seconds": 4,
+      "emotion": "empathetic"
+    },
+    {
+      "scene_number": 5,
+      "speaker": "Expert",
+      "dialogue": "That's when I found Primal Queen. Six organs freeze-dried into capsules... like supports like.",
+      "visual_direction": "Expert leaning forward slightly, more engaged",
+      "duration_seconds": 4,
+      "emotion": "authoritative"
+    },
+    {
+      "scene_number": 6,
+      "speaker": "Expert",
+      "dialogue": "Heme iron your body actually absorbs. B12 in the form nature intended... not synthetic garbage!",
+      "visual_direction": "Expert with confident expression, slight emphasis on 'actually'",
+      "duration_seconds": 4,
+      "emotion": "passionate"
+    },
+    {
+      "scene_number": 7,
+      "speaker": "Expert",
+      "dialogue": "My patients? Hair thickens by month two. Energy back by week three. 365-day guarantee... let your bloodwork decide.",
+      "visual_direction": "Expert nodding with confidence, direct eye contact",
+      "duration_seconds": 6,
+      "emotion": "authoritative"
+    }
+  ],
+  "broll_suggestions": [
+    "Split screen showing modern grocery store produce vs traditional butcher shop with organ meats",
+    "Close-up of synthetic vitamin pills vs freeze-dried organ capsules",
+    "Before/after hair thickness comparison shots",
+    "Woman looking exhausted at 2pm vs energetic woman working",
+    "Historical footage of traditional food preparation"
+  ]
+}

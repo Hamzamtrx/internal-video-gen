@@ -1,0 +1,61 @@
+[Script Info]
+Title: Captions
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,117,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,3,2,10,10,350,1
+Style: Highlight,Arial Black,117,&H0000FFFF,&H0000FFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,3,2,10,10,350,1
+Style: Number,Arial Black,130,&H0000FFFF,&H0000FFFF,&H00000000,&H80000000,1,0,0,0,110,110,0,0,1,7,3,2,10,10,350,1
+Style: Brand,Arial Black,123,&H0080BFFF,&H0080BFFF,&H00000000,&H80000000,1,0,0,0,105,105,0,0,1,6,3,2,10,10,350,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.80,Default,,0,0,0,,THERE'S SOMETHING
+Dialogue: 0,0:00:00.64,0:00:01.38,Default,,0,0,0,,CALLED THE
+Dialogue: 0,0:00:01.23,0:00:02.60,Default,,0,0,0,,PREGNENOLONE STEEL
+Dialogue: 0,0:00:02.67,0:00:03.22,Default,,0,0,0,,IT'S WHY
+Dialogue: 0,0:00:03.07,0:00:03.89,Default,,0,0,0,,YOU'RE EXHAUSTED
+Dialogue: 0,0:00:03.75,0:00:04.33,Default,,0,0,0,,NO MATTER
+Dialogue: 0,0:00:04.19,0:00:04.81,Default,,0,0,0,,WHAT YOU
+Dialogue: 0,0:00:04.67,0:00:07.54,Default,,0,0,0,,TAKE PREGNENOLONE
+Dialogue: 0,0:00:07.39,0:00:08.17,Default,,0,0,0,,IS THE
+Dialogue: 0,0:00:08.02,0:00:09.06,Default,,0,0,0,,RAW MATERIAL
+Dialogue: 0,0:00:08.91,0:00:09.83,Default,,0,0,0,,FOR ALL
+Dialogue: 0,0:00:09.68,0:00:10.58,Default,,0,0,0,,YOUR HORMONES
+Dialogue: 0,0:00:11.33,0:00:11.79,Default,,0,0,0,,THINK OF
+Dialogue: 0,0:00:11.64,0:00:12.41,Default,,0,0,0,,IT LIKE
+Dialogue: 0,0:00:12.26,0:00:14.21,Default,,0,0,0,,DOUGH WHEN
+Dialogue: 0,0:00:14.06,0:00:15.01,Default,,0,0,0,,YOU'RE STRESSED
+Dialogue: 0,0:00:14.92,0:00:15.92,Default,,0,0,0,,YOUR BODY
+Dialogue: 0,0:00:15.76,0:00:16.96,Default,,0,0,0,,STEALS ALL
+Dialogue: 0,0:00:16.80,0:00:17.50,Default,,0,0,0,,THE DOUGH
+Dialogue: 0,0:00:17.34,0:00:18.40,Default,,0,0,0,,FOR CORTISOL
+Dialogue: 0,0:00:19.14,0:00:20.08,Default,,0,0,0,,{\fscx110\fscy110\c&H00FFFF&}NOTHING{\fscx100\fscy100\c&HFFFFFF&} LUSHT
+Dialogue: 0,0:00:19.92,0:00:20.92,Default,,0,0,0,,FOR ENERGY
+Dialogue: 0,0:00:21.87,0:00:22.38,Default,,0,0,0,,OSH WILL
+Dialogue: 0,0:00:22.23,0:00:22.66,Default,,0,0,0,,GO INTO
+Dialogue: 0,0:00:22.62,0:00:23.10,Default,,0,0,0,,I CAN'T
+Dialogue: 0,0:00:22.94,0:00:23.92,Default,,0,0,0,,FIX THIS
+Dialogue: 0,0:00:24.41,0:00:25.33,Default,,0,0,0,,IT CALMS
+Dialogue: 0,0:00:25.18,0:00:25.90,Default,,0,0,0,,THE THIEF
+Dialogue: 0,0:00:26.48,0:00:27.30,Default,,0,0,0,,IT DOESN'T
+Dialogue: 0,0:00:27.14,0:00:27.78,Default,,0,0,0,,FEED THE
+Dialogue: 0,0:00:27.62,0:00:28.94,Default,,0,0,0,,DOUGH BEEF
+Dialogue: 0,0:00:28.78,0:00:29.66,Default,,0,0,0,,ORGANS DO
+Dialogue: 0,0:00:29.66,0:00:30.28,Default,,0,0,0,,THAT'S WHY
+Dialogue: 0,0:00:30.12,0:00:30.66,Default,,0,0,0,,I PUT
+Dialogue: 0,0:00:30.50,0:00:31.24,Default,,0,0,0,,MY PATIENCE
+Dialogue: 0,0:00:31.08,0:00:31.82,Default,,0,0,0,,ON {\fscx110\fscy110\c&H00FFFF&}PRIMAL{\fscx100\fscy100\c&HFFFFFF&}
+Dialogue: 0,0:00:31.66,0:00:32.60,Default,,0,0,0,,{\fscx110\fscy110\c&H00FFFF&}QUEEN{\fscx100\fscy100\c&HFFFFFF&} FIX
+Dialogue: 0,0:00:32.45,0:00:33.52,Default,,0,0,0,,ORGANS TWO
+Dialogue: 0,0:00:33.37,0:00:35.74,Default,,0,0,0,,CAPSULES {\fscx115\fscy115\c&H00FFFF&}365{\fscx100\fscy100\c&HFFFFFF&}
+Dialogue: 0,0:00:35.59,0:00:36.75,Default,,0,0,0,,DAY GUARANTEE
+Dialogue: 0,0:00:37.31,0:00:38.78,Default,,0,0,0,,YEAH {\fscx110\fscy110\c&H00FFFF&}STOP{\fscx100\fscy100\c&HFFFFFF&}
+Dialogue: 0,0:00:38.63,0:00:39.62,Default,,0,0,0,,CALMING THE
+Dialogue: 0,0:00:39.47,0:00:41.14,Default,,0,0,0,,THIEF FEED
+Dialogue: 0,0:00:40.99,0:00:41.67,Default,,0,0,0,,THE DOUGH
+Dialogue: 0,0:00:41.77,0:00:42.02,Default,,0,0,0,,YEAH
